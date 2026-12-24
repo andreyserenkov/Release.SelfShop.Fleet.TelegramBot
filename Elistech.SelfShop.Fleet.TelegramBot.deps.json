@@ -1,0 +1,2579 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0/linux-x64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {},
+    ".NETCoreApp,Version=v11.0/linux-x64": {
+      "Elistech.SelfShop.Fleet.TelegramBot/1.0.0": {
+        "dependencies": {
+          "Elistech.Platform.Application": "16.0.0",
+          "Elistech.Platform.Common": "1.0.0",
+          "Elistech.Platform.EntityFrameworkCore": "16.0.0",
+          "Elistech.SelfShop.AI": "1.0.0",
+          "Microsoft.ML.OnnxRuntime": "1.32.0",
+          "Microsoft.ML.Tokenizers": "3.0.0",
+          "NLog.Extensions.Logging": "6.3.0"
+        },
+        "runtime": {
+          "Elistech.SelfShop.Fleet.TelegramBot.dll": {}
+        }
+      },
+      "Abp/12.1.0": {
+        "dependencies": {
+          "Castle.Core": "5.2.1",
+          "Castle.Core.AsyncInterceptor": "2.1.0",
+          "Castle.LoggingFacility": "6.0.0",
+          "JetBrains.Annotations": "2026.2.0",
+          "Newtonsoft.Json": "13.0.4",
+          "Nito.AsyncEx.Context": "5.1.2",
+          "Nito.AsyncEx.Coordination": "5.1.2",
+          "System.Configuration.ConfigurationManager": "11.0.0",
+          "System.Linq.Dynamic.Core": "1.7.4",
+          "System.Runtime.Serialization.Formatters": "11.0.0",
+          "System.Xml.XPath.XmlDocument": "4.7.0",
+          "TimeZoneConverter": "8.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Abp.dll": {
+            "assemblyVersion": "12.1.0.0",
+            "fileVersion": "12.1.0.0",
+            "localPath": "Abp.dll"
+          }
+        }
+      },
+      "Abp.AspNetZeroCore/7.0.0": {
+        "dependencies": {
+          "Abp.Web.Common": "12.1.0",
+          "Abp.ZeroCore": "12.1.0"
+        },
+        "runtime": {
+          "lib/net11.0/Abp.AspNetZeroCore.dll": {
+            "assemblyVersion": "7.0.0.0",
+            "fileVersion": "7.0.0.0",
+            "localPath": "Abp.AspNetZeroCore.dll"
+          }
+        }
+      },
+      "Abp.EntityFramework.Common/12.1.0": {
+        "dependencies": {
+          "Abp": "12.1.0"
+        },
+        "runtime": {
+          "lib/net11.0/Abp.EntityFramework.Common.dll": {
+            "assemblyVersion": "12.1.0.0",
+            "fileVersion": "12.1.0.0",
+            "localPath": "Abp.EntityFramework.Common.dll"
+          }
+        }
+      },
+      "Abp.EntityFrameworkCore/12.1.0": {
+        "dependencies": {
+          "Abp.EntityFramework.Common": "12.1.0",
+          "Microsoft.EntityFrameworkCore": "11.0.0",
+          "Microsoft.EntityFrameworkCore.Relational": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Abp.EntityFrameworkCore.dll": {
+            "assemblyVersion": "12.1.0.0",
+            "fileVersion": "12.1.0.0",
+            "localPath": "Abp.EntityFrameworkCore.dll"
+          }
+        }
+      },
+      "Abp.MailKit/12.1.0": {
+        "dependencies": {
+          "Abp": "12.1.0",
+          "MailKit": "5.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Abp.MailKit.dll": {
+            "assemblyVersion": "12.1.0.0",
+            "fileVersion": "12.1.0.0",
+            "localPath": "Abp.MailKit.dll"
+          }
+        }
+      },
+      "Abp.Mapperly/12.1.0": {
+        "dependencies": {
+          "Abp": "12.1.0",
+          "Riok.Mapperly": "4.3.1"
+        },
+        "runtime": {
+          "lib/net11.0/Abp.Mapperly.dll": {
+            "assemblyVersion": "12.1.0.0",
+            "fileVersion": "12.1.0.0",
+            "localPath": "Abp.Mapperly.dll"
+          }
+        }
+      },
+      "Abp.Web.Common/12.1.0": {
+        "dependencies": {
+          "Abp": "12.1.0",
+          "NUglify": "1.23.6"
+        },
+        "runtime": {
+          "lib/net11.0/Abp.Web.Common.dll": {
+            "assemblyVersion": "12.1.0.0",
+            "fileVersion": "12.1.0.0",
+            "localPath": "Abp.Web.Common.dll"
+          }
+        }
+      },
+      "Abp.Zero.Common/12.1.0": {
+        "dependencies": {
+          "Abp": "12.1.0"
+        },
+        "runtime": {
+          "lib/net11.0/Abp.Zero.Common.dll": {
+            "assemblyVersion": "12.1.0.0",
+            "fileVersion": "12.1.0.0",
+            "localPath": "Abp.Zero.Common.dll"
+          }
+        }
+      },
+      "Abp.Zero.Ldap/12.1.0": {
+        "dependencies": {
+          "Abp.Zero.Common": "12.1.0",
+          "System.DirectoryServices.AccountManagement": "11.0.0",
+          "System.DirectoryServices.Protocols": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Abp.Zero.Ldap.dll": {
+            "assemblyVersion": "12.1.0.0",
+            "fileVersion": "12.1.0.0",
+            "localPath": "Abp.Zero.Ldap.dll"
+          }
+        }
+      },
+      "Abp.ZeroCore/12.1.0": {
+        "dependencies": {
+          "Abp.Zero.Common": "12.1.0"
+        },
+        "runtime": {
+          "lib/net11.0/Abp.ZeroCore.dll": {
+            "assemblyVersion": "12.1.0.0",
+            "fileVersion": "12.1.0.0",
+            "localPath": "Abp.ZeroCore.dll"
+          }
+        }
+      },
+      "Abp.ZeroCore.EntityFrameworkCore/12.1.0": {
+        "dependencies": {
+          "Abp.EntityFrameworkCore": "12.1.0",
+          "Abp.ZeroCore": "12.1.0"
+        },
+        "runtime": {
+          "lib/net11.0/Abp.ZeroCore.EntityFrameworkCore.dll": {
+            "assemblyVersion": "12.1.0.0",
+            "fileVersion": "12.1.0.0",
+            "localPath": "Abp.ZeroCore.EntityFrameworkCore.dll"
+          }
+        }
+      },
+      "Abp.ZeroCore.OpenIddict/12.1.0": {
+        "dependencies": {
+          "Abp.ZeroCore": "12.1.0",
+          "OpenIddict.Core": "7.8.0"
+        },
+        "runtime": {
+          "lib/net11.0/Abp.ZeroCore.OpenIddict.dll": {
+            "assemblyVersion": "12.1.0.0",
+            "fileVersion": "12.1.0.0",
+            "localPath": "Abp.ZeroCore.OpenIddict.dll"
+          }
+        }
+      },
+      "Abp.ZeroCore.OpenIddict.EntityFrameworkCore/12.1.0": {
+        "dependencies": {
+          "Abp.Zero.Common": "12.1.0",
+          "Abp.ZeroCore.EntityFrameworkCore": "12.1.0",
+          "Abp.ZeroCore.OpenIddict": "12.1.0",
+          "OpenIddict.EntityFrameworkCore": "7.8.0"
+        },
+        "runtime": {
+          "lib/net11.0/Abp.ZeroCore.OpenIddict.EntityFrameworkCore.dll": {
+            "assemblyVersion": "12.1.0.0",
+            "fileVersion": "12.1.0.0",
+            "localPath": "Abp.ZeroCore.OpenIddict.EntityFrameworkCore.dll"
+          }
+        }
+      },
+      "Anthropic/13.22.0": {
+        "dependencies": {
+          "Microsoft.Extensions.AI.Abstractions": "11.1.0"
+        },
+        "runtime": {
+          "lib/net9.0/Anthropic.dll": {
+            "assemblyVersion": "13.22.0.0",
+            "fileVersion": "13.22.0.0",
+            "localPath": "Anthropic.dll"
+          }
+        }
+      },
+      "Azure.Core/1.61.0": {
+        "dependencies": {
+          "Microsoft.Bcl.AsyncInterfaces": "10.0.9",
+          "Microsoft.Identity.Client": "4.84.2",
+          "Microsoft.Identity.Client.Extensions.Msal": "4.84.2",
+          "System.ClientModel": "1.16.0",
+          "System.Memory.Data": "10.0.10"
+        },
+        "runtime": {
+          "lib/net10.0/Azure.Core.dll": {
+            "assemblyVersion": "1.61.0.0",
+            "fileVersion": "1.6100.26.40406",
+            "localPath": "Azure.Core.dll"
+          }
+        }
+      },
+      "Azure.Extensions.AspNetCore.Configuration.Secrets/1.5.2": {
+        "dependencies": {
+          "Azure.Core": "1.61.0",
+          "Azure.Security.KeyVault.Secrets": "4.11.0"
+        },
+        "runtime": {
+          "lib/net10.0/Azure.Extensions.AspNetCore.Configuration.Secrets.dll": {
+            "assemblyVersion": "1.5.2.0",
+            "fileVersion": "1.500.226.41705",
+            "localPath": "Azure.Extensions.AspNetCore.Configuration.Secrets.dll"
+          }
+        }
+      },
+      "Azure.Identity/1.21.0": {
+        "dependencies": {
+          "Azure.Core": "1.61.0"
+        },
+        "runtime": {
+          "lib/net10.0/Azure.Identity.dll": {
+            "assemblyVersion": "1.21.0.0",
+            "fileVersion": "1.2100.26.21009",
+            "localPath": "Azure.Identity.dll"
+          }
+        }
+      },
+      "Azure.Security.KeyVault.Secrets/4.11.0": {
+        "dependencies": {
+          "Azure.Core": "1.61.0"
+        },
+        "runtime": {
+          "lib/net10.0/Azure.Security.KeyVault.Secrets.dll": {
+            "assemblyVersion": "4.11.0.0",
+            "fileVersion": "4.1100.26.25505",
+            "localPath": "Azure.Security.KeyVault.Secrets.dll"
+          }
+        }
+      },
+      "BouncyCastle.Cryptography/2.6.2": {
+        "runtime": {
+          "lib/net6.0/BouncyCastle.Cryptography.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.6.2.46322",
+            "localPath": "BouncyCastle.Cryptography.dll"
+          }
+        }
+      },
+      "Castle.Core/5.2.1": {
+        "runtime": {
+          "lib/net6.0/Castle.Core.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.2.1.0",
+            "localPath": "Castle.Core.dll"
+          }
+        }
+      },
+      "Castle.Core.AsyncInterceptor/2.1.0": {
+        "dependencies": {
+          "Castle.Core": "5.2.1"
+        },
+        "runtime": {
+          "lib/net6.0/Castle.Core.AsyncInterceptor.dll": {
+            "assemblyVersion": "2.1.0.0",
+            "fileVersion": "2.1.0.0",
+            "localPath": "Castle.Core.AsyncInterceptor.dll"
+          }
+        }
+      },
+      "Castle.LoggingFacility/6.0.0": {
+        "dependencies": {
+          "Castle.Windsor": "6.0.0"
+        },
+        "runtime": {
+          "lib/net6.0/Castle.Facilities.Logging.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.0.0",
+            "localPath": "Castle.Facilities.Logging.dll"
+          }
+        }
+      },
+      "Castle.Windsor/6.0.0": {
+        "dependencies": {
+          "Castle.Core": "5.2.1",
+          "Microsoft.Extensions.DependencyModel": "6.0.0"
+        },
+        "runtime": {
+          "lib/net6.0/Castle.Windsor.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.0.0",
+            "localPath": "Castle.Windsor.dll"
+          }
+        }
+      },
+      "Castle.Windsor.MsDependencyInjection/6.0.0": {
+        "dependencies": {
+          "Castle.Core": "5.2.1",
+          "Castle.Windsor": "6.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Castle.Windsor.MsDependencyInjection.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.0.0",
+            "localPath": "Castle.Windsor.MsDependencyInjection.dll"
+          }
+        }
+      },
+      "Enums.NET/5.0.0": {
+        "runtime": {
+          "lib/net7.0/Enums.NET.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0",
+            "localPath": "Enums.NET.dll"
+          }
+        }
+      },
+      "ExtendedNumerics.BigDecimal/2025.1001.2.129": {
+        "runtime": {
+          "lib/net8.0/ExtendedNumerics.BigDecimal.dll": {
+            "assemblyVersion": "2025.1001.2.129",
+            "fileVersion": "2025.1001.2.129",
+            "localPath": "ExtendedNumerics.BigDecimal.dll"
+          }
+        }
+      },
+      "JetBrains.Annotations/2026.2.0": {
+        "runtime": {
+          "lib/netstandard2.0/JetBrains.Annotations.dll": {
+            "assemblyVersion": "4242.42.42.42",
+            "fileVersion": "2026.2.0.0",
+            "localPath": "JetBrains.Annotations.dll"
+          }
+        }
+      },
+      "MailKit/5.0.0": {
+        "dependencies": {
+          "MimeKit.Core": "5.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/MailKit.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0",
+            "localPath": "MailKit.dll"
+          }
+        }
+      },
+      "Markdig.Signed/0.38.0": {
+        "runtime": {
+          "lib/net8.0/Markdig.Signed.dll": {
+            "assemblyVersion": "0.38.0.0",
+            "fileVersion": "0.38.0.0",
+            "localPath": "Markdig.Signed.dll"
+          }
+        }
+      },
+      "MathNet.Numerics.Signed/5.0.0": {
+        "runtime": {
+          "lib/net6.0/MathNet.Numerics.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0",
+            "localPath": "MathNet.Numerics.dll"
+          }
+        }
+      },
+      "Microsoft.Bcl.AsyncInterfaces/10.0.9": {
+        "runtime": {
+          "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll": {
+            "assemblyVersion": "10.0.0.9",
+            "fileVersion": "10.0.926.27113",
+            "localPath": "Microsoft.Bcl.AsyncInterfaces.dll"
+          }
+        }
+      },
+      "Microsoft.Bcl.Cryptography/11.0.1": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Bcl.Cryptography.dll": {
+            "assemblyVersion": "11.0.0.1",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Bcl.Cryptography.dll"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.Common/5.0.0": {
+        "runtime": {
+          "lib/net9.0/Microsoft.CodeAnalysis.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.25.56712",
+            "localPath": "Microsoft.CodeAnalysis.dll"
+          }
+        },
+        "resources": {
+          "lib/net9.0/cs/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "cs",
+            "localPath": "cs/Microsoft.CodeAnalysis.resources.dll"
+          },
+          "lib/net9.0/de/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "de",
+            "localPath": "de/Microsoft.CodeAnalysis.resources.dll"
+          },
+          "lib/net9.0/es/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "es",
+            "localPath": "es/Microsoft.CodeAnalysis.resources.dll"
+          },
+          "lib/net9.0/fr/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "fr",
+            "localPath": "fr/Microsoft.CodeAnalysis.resources.dll"
+          },
+          "lib/net9.0/it/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "it",
+            "localPath": "it/Microsoft.CodeAnalysis.resources.dll"
+          },
+          "lib/net9.0/ja/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "ja",
+            "localPath": "ja/Microsoft.CodeAnalysis.resources.dll"
+          },
+          "lib/net9.0/ko/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "ko",
+            "localPath": "ko/Microsoft.CodeAnalysis.resources.dll"
+          },
+          "lib/net9.0/pl/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "pl",
+            "localPath": "pl/Microsoft.CodeAnalysis.resources.dll"
+          },
+          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "pt-BR",
+            "localPath": "pt-BR/Microsoft.CodeAnalysis.resources.dll"
+          },
+          "lib/net9.0/ru/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "ru",
+            "localPath": "ru/Microsoft.CodeAnalysis.resources.dll"
+          },
+          "lib/net9.0/tr/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "tr",
+            "localPath": "tr/Microsoft.CodeAnalysis.resources.dll"
+          },
+          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "zh-Hans",
+            "localPath": "zh-Hans/Microsoft.CodeAnalysis.resources.dll"
+          },
+          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "zh-Hant",
+            "localPath": "zh-Hant/Microsoft.CodeAnalysis.resources.dll"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.CSharp/5.0.0": {
+        "dependencies": {
+          "Microsoft.CodeAnalysis.Common": "5.0.0"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.CodeAnalysis.CSharp.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.25.56712",
+            "localPath": "Microsoft.CodeAnalysis.CSharp.dll"
+          }
+        },
+        "resources": {
+          "lib/net9.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "cs",
+            "localPath": "cs/Microsoft.CodeAnalysis.CSharp.resources.dll"
+          },
+          "lib/net9.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "de",
+            "localPath": "de/Microsoft.CodeAnalysis.CSharp.resources.dll"
+          },
+          "lib/net9.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "es",
+            "localPath": "es/Microsoft.CodeAnalysis.CSharp.resources.dll"
+          },
+          "lib/net9.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "fr",
+            "localPath": "fr/Microsoft.CodeAnalysis.CSharp.resources.dll"
+          },
+          "lib/net9.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "it",
+            "localPath": "it/Microsoft.CodeAnalysis.CSharp.resources.dll"
+          },
+          "lib/net9.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "ja",
+            "localPath": "ja/Microsoft.CodeAnalysis.CSharp.resources.dll"
+          },
+          "lib/net9.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "ko",
+            "localPath": "ko/Microsoft.CodeAnalysis.CSharp.resources.dll"
+          },
+          "lib/net9.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "pl",
+            "localPath": "pl/Microsoft.CodeAnalysis.CSharp.resources.dll"
+          },
+          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "pt-BR",
+            "localPath": "pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll"
+          },
+          "lib/net9.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "ru",
+            "localPath": "ru/Microsoft.CodeAnalysis.CSharp.resources.dll"
+          },
+          "lib/net9.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "tr",
+            "localPath": "tr/Microsoft.CodeAnalysis.CSharp.resources.dll"
+          },
+          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "zh-Hans",
+            "localPath": "zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll"
+          },
+          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "zh-Hant",
+            "localPath": "zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.VisualBasic/5.0.0": {
+        "dependencies": {
+          "Microsoft.CodeAnalysis.Common": "5.0.0"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.CodeAnalysis.VisualBasic.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.25.56712",
+            "localPath": "Microsoft.CodeAnalysis.VisualBasic.dll"
+          }
+        },
+        "resources": {
+          "lib/net9.0/cs/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "cs",
+            "localPath": "cs/Microsoft.CodeAnalysis.VisualBasic.resources.dll"
+          },
+          "lib/net9.0/de/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "de",
+            "localPath": "de/Microsoft.CodeAnalysis.VisualBasic.resources.dll"
+          },
+          "lib/net9.0/es/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "es",
+            "localPath": "es/Microsoft.CodeAnalysis.VisualBasic.resources.dll"
+          },
+          "lib/net9.0/fr/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "fr",
+            "localPath": "fr/Microsoft.CodeAnalysis.VisualBasic.resources.dll"
+          },
+          "lib/net9.0/it/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "it",
+            "localPath": "it/Microsoft.CodeAnalysis.VisualBasic.resources.dll"
+          },
+          "lib/net9.0/ja/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "ja",
+            "localPath": "ja/Microsoft.CodeAnalysis.VisualBasic.resources.dll"
+          },
+          "lib/net9.0/ko/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "ko",
+            "localPath": "ko/Microsoft.CodeAnalysis.VisualBasic.resources.dll"
+          },
+          "lib/net9.0/pl/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "pl",
+            "localPath": "pl/Microsoft.CodeAnalysis.VisualBasic.resources.dll"
+          },
+          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "pt-BR",
+            "localPath": "pt-BR/Microsoft.CodeAnalysis.VisualBasic.resources.dll"
+          },
+          "lib/net9.0/ru/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "ru",
+            "localPath": "ru/Microsoft.CodeAnalysis.VisualBasic.resources.dll"
+          },
+          "lib/net9.0/tr/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "tr",
+            "localPath": "tr/Microsoft.CodeAnalysis.VisualBasic.resources.dll"
+          },
+          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "zh-Hans",
+            "localPath": "zh-Hans/Microsoft.CodeAnalysis.VisualBasic.resources.dll"
+          },
+          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "zh-Hant",
+            "localPath": "zh-Hant/Microsoft.CodeAnalysis.VisualBasic.resources.dll"
+          }
+        }
+      },
+      "Microsoft.Data.SqlClient/5.2.3": {
+        "dependencies": {
+          "Azure.Identity": "1.21.0",
+          "Microsoft.Identity.Client": "4.84.2",
+          "Microsoft.IdentityModel.JsonWebTokens": "8.25.0",
+          "Microsoft.IdentityModel.Protocols.OpenIdConnect": "8.25.0",
+          "Microsoft.SqlServer.Server": "1.0.0",
+          "System.Configuration.ConfigurationManager": "11.0.0",
+          "System.Runtime.Caching": "8.0.0"
+        },
+        "runtime": {
+          "runtimes/unix/lib/net8.0/Microsoft.Data.SqlClient.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.23.25118.4",
+            "localPath": "Microsoft.Data.SqlClient.dll"
+          }
+        },
+        "resources": {
+          "lib/net8.0/de/Microsoft.Data.SqlClient.resources.dll": {
+            "locale": "de",
+            "localPath": "de/Microsoft.Data.SqlClient.resources.dll"
+          },
+          "lib/net8.0/es/Microsoft.Data.SqlClient.resources.dll": {
+            "locale": "es",
+            "localPath": "es/Microsoft.Data.SqlClient.resources.dll"
+          },
+          "lib/net8.0/fr/Microsoft.Data.SqlClient.resources.dll": {
+            "locale": "fr",
+            "localPath": "fr/Microsoft.Data.SqlClient.resources.dll"
+          },
+          "lib/net8.0/it/Microsoft.Data.SqlClient.resources.dll": {
+            "locale": "it",
+            "localPath": "it/Microsoft.Data.SqlClient.resources.dll"
+          },
+          "lib/net8.0/ja/Microsoft.Data.SqlClient.resources.dll": {
+            "locale": "ja",
+            "localPath": "ja/Microsoft.Data.SqlClient.resources.dll"
+          },
+          "lib/net8.0/ko/Microsoft.Data.SqlClient.resources.dll": {
+            "locale": "ko",
+            "localPath": "ko/Microsoft.Data.SqlClient.resources.dll"
+          },
+          "lib/net8.0/pt-BR/Microsoft.Data.SqlClient.resources.dll": {
+            "locale": "pt-BR",
+            "localPath": "pt-BR/Microsoft.Data.SqlClient.resources.dll"
+          },
+          "lib/net8.0/ru/Microsoft.Data.SqlClient.resources.dll": {
+            "locale": "ru",
+            "localPath": "ru/Microsoft.Data.SqlClient.resources.dll"
+          },
+          "lib/net8.0/zh-Hans/Microsoft.Data.SqlClient.resources.dll": {
+            "locale": "zh-Hans",
+            "localPath": "zh-Hans/Microsoft.Data.SqlClient.resources.dll"
+          },
+          "lib/net8.0/zh-Hant/Microsoft.Data.SqlClient.resources.dll": {
+            "locale": "zh-Hant",
+            "localPath": "zh-Hant/Microsoft.Data.SqlClient.resources.dll"
+          }
+        }
+      },
+      "Microsoft.EntityFrameworkCore/11.0.0": {
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore.Abstractions": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.EntityFrameworkCore.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.EntityFrameworkCore.dll"
+          }
+        }
+      },
+      "Microsoft.EntityFrameworkCore.Abstractions/11.0.0": {
+        "runtime": {
+          "lib/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.EntityFrameworkCore.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.EntityFrameworkCore.Relational/11.0.0": {
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.EntityFrameworkCore.Relational.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "Microsoft.EntityFrameworkCore.Relational.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.AI/11.1.0": {
+        "dependencies": {
+          "Microsoft.Extensions.AI.Abstractions": "11.1.0",
+          "System.Numerics.Tensors": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.AI.dll": {
+            "assemblyVersion": "11.1.0.0",
+            "fileVersion": "11.100.26.60712",
+            "localPath": "Microsoft.Extensions.AI.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.AI.Abstractions/11.1.0": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.AI.Abstractions.dll": {
+            "assemblyVersion": "11.1.0.0",
+            "fileVersion": "11.100.26.60712",
+            "localPath": "Microsoft.Extensions.AI.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.AI.OpenAI/11.1.0": {
+        "dependencies": {
+          "Microsoft.Extensions.AI.Abstractions": "11.1.0",
+          "OpenAI": "2.15.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.AI.OpenAI.dll": {
+            "assemblyVersion": "11.1.0.0",
+            "fileVersion": "11.100.26.60712",
+            "localPath": "Microsoft.Extensions.AI.OpenAI.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyModel/6.0.0": {
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Extensions.DependencyModel.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.21.52210",
+            "localPath": "Microsoft.Extensions.DependencyModel.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Hosting.Systemd/11.0.1": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Hosting.Systemd.dll": {
+            "assemblyVersion": "11.0.0.1",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Hosting.Systemd.dll"
+          }
+        }
+      },
+      "Microsoft.Identity.Client/4.84.2": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Abstractions": "8.25.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Identity.Client.dll": {
+            "assemblyVersion": "4.84.2.0",
+            "fileVersion": "4.84.2.0",
+            "localPath": "Microsoft.Identity.Client.dll"
+          }
+        }
+      },
+      "Microsoft.Identity.Client.Extensions.Msal/4.84.2": {
+        "dependencies": {
+          "Microsoft.Identity.Client": "4.84.2",
+          "System.Security.Cryptography.ProtectedData": "11.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll": {
+            "assemblyVersion": "4.84.2.0",
+            "fileVersion": "4.84.2.0",
+            "localPath": "Microsoft.Identity.Client.Extensions.Msal.dll"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Abstractions/8.25.0": {
+        "runtime": {
+          "lib/net10.0/Microsoft.IdentityModel.Abstractions.dll": {
+            "assemblyVersion": "8.25.0.0",
+            "fileVersion": "8.25.0.26320",
+            "localPath": "Microsoft.IdentityModel.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.JsonWebTokens/8.25.0": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Tokens": "8.25.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.IdentityModel.JsonWebTokens.dll": {
+            "assemblyVersion": "8.25.0.0",
+            "fileVersion": "8.25.0.26320",
+            "localPath": "Microsoft.IdentityModel.JsonWebTokens.dll"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Logging/8.25.0": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Abstractions": "8.25.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.IdentityModel.Logging.dll": {
+            "assemblyVersion": "8.25.0.0",
+            "fileVersion": "8.25.0.26320",
+            "localPath": "Microsoft.IdentityModel.Logging.dll"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Protocols/8.25.0": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Tokens": "8.25.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.IdentityModel.Protocols.dll": {
+            "assemblyVersion": "8.25.0.0",
+            "fileVersion": "8.25.0.26320",
+            "localPath": "Microsoft.IdentityModel.Protocols.dll"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Protocols.OpenIdConnect/8.25.0": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Protocols": "8.25.0",
+          "System.IdentityModel.Tokens.Jwt": "8.25.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll": {
+            "assemblyVersion": "8.25.0.0",
+            "fileVersion": "8.25.0.26320",
+            "localPath": "Microsoft.IdentityModel.Protocols.OpenIdConnect.dll"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Tokens/8.25.0": {
+        "dependencies": {
+          "Microsoft.Bcl.Cryptography": "11.0.1",
+          "Microsoft.IdentityModel.Logging": "8.25.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.IdentityModel.Tokens.dll": {
+            "assemblyVersion": "8.25.0.0",
+            "fileVersion": "8.25.0.26320",
+            "localPath": "Microsoft.IdentityModel.Tokens.dll"
+          }
+        }
+      },
+      "Microsoft.IO.RecyclableMemoryStream/3.0.1": {
+        "runtime": {
+          "lib/net6.0/Microsoft.IO.RecyclableMemoryStream.dll": {
+            "assemblyVersion": "3.0.1.0",
+            "fileVersion": "3.0.1.0",
+            "localPath": "Microsoft.IO.RecyclableMemoryStream.dll"
+          }
+        }
+      },
+      "Microsoft.ML.OnnxRuntime/1.32.0": {
+        "dependencies": {
+          "Microsoft.ML.OnnxRuntime.Managed": "1.32.0"
+        },
+        "native": {
+          "runtimes/linux-x64/native/libonnxruntime.so": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libonnxruntime.so"
+          },
+          "runtimes/linux-x64/native/libonnxruntime_providers_shared.so": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libonnxruntime_providers_shared.so"
+          }
+        }
+      },
+      "Microsoft.ML.OnnxRuntime.Managed/1.32.0": {
+        "dependencies": {
+          "System.Numerics.Tensors": "11.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.ML.OnnxRuntime.dll": {
+            "assemblyVersion": "1.32.0.0",
+            "fileVersion": "1.32.0.0",
+            "localPath": "Microsoft.ML.OnnxRuntime.dll"
+          }
+        }
+      },
+      "Microsoft.ML.Tokenizers/3.0.0": {
+        "runtime": {
+          "lib/net8.0/Microsoft.ML.Tokenizers.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "3.0.26.55901",
+            "localPath": "Microsoft.ML.Tokenizers.dll"
+          }
+        }
+      },
+      "Microsoft.SqlServer.Server/1.0.0": {
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.SqlServer.Server.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0",
+            "localPath": "Microsoft.SqlServer.Server.dll"
+          }
+        }
+      },
+      "Microsoft.Win32.SystemEvents/6.0.0": {
+        "runtime": {
+          "lib/net6.0/Microsoft.Win32.SystemEvents.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.21.52210",
+            "localPath": "Microsoft.Win32.SystemEvents.dll"
+          }
+        }
+      },
+      "MimeKit.Core/5.0.0": {
+        "runtime": {
+          "lib/net10.0/MimeKit.Core.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0",
+            "localPath": "MimeKit.Core.dll"
+          }
+        }
+      },
+      "MiniExcel/2.0.1": {
+        "dependencies": {
+          "MiniExcel.Core": "2.0.1",
+          "MiniExcel.Csv": "2.0.1",
+          "MiniExcel.OpenXml": "2.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/MiniExcel.dll": {
+            "assemblyVersion": "2.0.1.0",
+            "fileVersion": "2.0.1.0",
+            "localPath": "MiniExcel.dll"
+          }
+        }
+      },
+      "MiniExcel.Core/2.0.1": {
+        "runtime": {
+          "lib/net11.0/MiniExcel.Core.dll": {
+            "assemblyVersion": "2.0.1.0",
+            "fileVersion": "2.0.1.0",
+            "localPath": "MiniExcel.Core.dll"
+          }
+        }
+      },
+      "MiniExcel.Csv/2.0.1": {
+        "dependencies": {
+          "MiniExcel.Core": "2.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/MiniExcel.Csv.dll": {
+            "assemblyVersion": "2.0.1.0",
+            "fileVersion": "2.0.1.0",
+            "localPath": "MiniExcel.Csv.dll"
+          }
+        }
+      },
+      "MiniExcel.OpenXml/2.0.1": {
+        "dependencies": {
+          "MiniExcel.Core": "2.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/MiniExcel.OpenXml.dll": {
+            "assemblyVersion": "2.0.1.0",
+            "fileVersion": "2.0.1.0",
+            "localPath": "MiniExcel.OpenXml.dll"
+          }
+        }
+      },
+      "MQTTnet/5.2.0.1603": {
+        "runtime": {
+          "lib/net10.0/MQTTnet.dll": {
+            "assemblyVersion": "5.2.0.1603",
+            "fileVersion": "5.2.0.1603",
+            "localPath": "MQTTnet.dll"
+          }
+        }
+      },
+      "NetTopologySuite/2.6.0": {
+        "runtime": {
+          "lib/netstandard2.1/NetTopologySuite.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0",
+            "localPath": "NetTopologySuite.dll"
+          }
+        }
+      },
+      "NetTopologySuite.IO.PostGis/2.1.0": {
+        "dependencies": {
+          "NetTopologySuite": "2.6.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/NetTopologySuite.IO.PostGis.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0",
+            "localPath": "NetTopologySuite.IO.PostGis.dll"
+          }
+        }
+      },
+      "Newtonsoft.Json/13.0.4": {
+        "runtime": {
+          "lib/net6.0/Newtonsoft.Json.dll": {
+            "assemblyVersion": "13.0.0.0",
+            "fileVersion": "13.0.4.30916",
+            "localPath": "Newtonsoft.Json.dll"
+          }
+        }
+      },
+      "Nito.AsyncEx.Context/5.1.2": {
+        "dependencies": {
+          "Nito.AsyncEx.Tasks": "5.1.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Nito.AsyncEx.Context.dll": {
+            "assemblyVersion": "5.1.2.0",
+            "fileVersion": "5.1.2.0",
+            "localPath": "Nito.AsyncEx.Context.dll"
+          }
+        }
+      },
+      "Nito.AsyncEx.Coordination/5.1.2": {
+        "dependencies": {
+          "Nito.AsyncEx.Tasks": "5.1.2",
+          "Nito.Collections.Deque": "1.1.1"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Nito.AsyncEx.Coordination.dll": {
+            "assemblyVersion": "5.1.2.0",
+            "fileVersion": "5.1.2.0",
+            "localPath": "Nito.AsyncEx.Coordination.dll"
+          }
+        }
+      },
+      "Nito.AsyncEx.Tasks/5.1.2": {
+        "dependencies": {
+          "Nito.Disposables": "2.2.1"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Nito.AsyncEx.Tasks.dll": {
+            "assemblyVersion": "5.1.2.0",
+            "fileVersion": "5.1.2.0",
+            "localPath": "Nito.AsyncEx.Tasks.dll"
+          }
+        }
+      },
+      "Nito.Collections.Deque/1.1.1": {
+        "runtime": {
+          "lib/netstandard2.0/Nito.Collections.Deque.dll": {
+            "assemblyVersion": "1.1.1.0",
+            "fileVersion": "1.1.1.0",
+            "localPath": "Nito.Collections.Deque.dll"
+          }
+        }
+      },
+      "Nito.Disposables/2.2.1": {
+        "runtime": {
+          "lib/netstandard2.1/Nito.Disposables.dll": {
+            "assemblyVersion": "2.2.1.0",
+            "fileVersion": "2.2.1.0",
+            "localPath": "Nito.Disposables.dll"
+          }
+        }
+      },
+      "NLog/6.2.2": {
+        "runtime": {
+          "lib/netstandard2.1/NLog.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.2.2.5975",
+            "localPath": "NLog.dll"
+          }
+        }
+      },
+      "NLog.Extensions.Logging/6.3.0": {
+        "dependencies": {
+          "NLog": "6.2.2"
+        },
+        "runtime": {
+          "lib/net11.0/NLog.Extensions.Logging.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.3.0.0",
+            "localPath": "NLog.Extensions.Logging.dll"
+          }
+        }
+      },
+      "Npgsql/11.0.0": {
+        "runtime": {
+          "lib/net10.0/Npgsql.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.0.0",
+            "localPath": "Npgsql.dll"
+          }
+        }
+      },
+      "Npgsql.EntityFrameworkCore.PostgreSQL/11.0.0": {
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore": "11.0.0",
+          "Microsoft.EntityFrameworkCore.Relational": "11.0.0",
+          "Npgsql": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.0.0",
+            "localPath": "Npgsql.EntityFrameworkCore.PostgreSQL.dll"
+          }
+        }
+      },
+      "Npgsql.EntityFrameworkCore.PostgreSQL.NetTopologySuite/11.0.0": {
+        "dependencies": {
+          "Npgsql.EntityFrameworkCore.PostgreSQL": "11.0.0",
+          "Npgsql.NetTopologySuite": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/Npgsql.EntityFrameworkCore.PostgreSQL.NetTopologySuite.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.0.0",
+            "localPath": "Npgsql.EntityFrameworkCore.PostgreSQL.NetTopologySuite.dll"
+          }
+        }
+      },
+      "Npgsql.NetTopologySuite/11.0.0": {
+        "dependencies": {
+          "NetTopologySuite": "2.6.0",
+          "NetTopologySuite.IO.PostGis": "2.1.0",
+          "Npgsql": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Npgsql.NetTopologySuite.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.0.0",
+            "localPath": "Npgsql.NetTopologySuite.dll"
+          }
+        }
+      },
+      "NPOI/2.8.1": {
+        "dependencies": {
+          "BouncyCastle.Cryptography": "2.6.2",
+          "Enums.NET": "5.0.0",
+          "ExtendedNumerics.BigDecimal": "2025.1001.2.129",
+          "MathNet.Numerics.Signed": "5.0.0",
+          "Microsoft.IO.RecyclableMemoryStream": "3.0.1",
+          "SharpZipLib": "1.4.2",
+          "SkiaSharp": "4.159.0",
+          "ZString": "2.6.0"
+        },
+        "runtime": {
+          "lib/net10.0/NPOI.Core.dll": {
+            "assemblyVersion": "2.8.1.0",
+            "fileVersion": "2.8.1.0",
+            "localPath": "NPOI.Core.dll"
+          },
+          "lib/net10.0/NPOI.OOXML.dll": {
+            "assemblyVersion": "2.8.1.0",
+            "fileVersion": "2.8.1.0",
+            "localPath": "NPOI.OOXML.dll"
+          },
+          "lib/net10.0/NPOI.OpenXml4Net.dll": {
+            "assemblyVersion": "2.8.1.0",
+            "fileVersion": "2.8.1.0",
+            "localPath": "NPOI.OpenXml4Net.dll"
+          },
+          "lib/net10.0/NPOI.OpenXmlFormats.dll": {
+            "assemblyVersion": "2.8.1.0",
+            "fileVersion": "2.8.1.0",
+            "localPath": "NPOI.OpenXmlFormats.dll"
+          }
+        }
+      },
+      "NUglify/1.23.6": {
+        "runtime": {
+          "lib/net10.0/NUglify.dll": {
+            "assemblyVersion": "1.23.6.0",
+            "fileVersion": "1.23.6.0",
+            "localPath": "NUglify.dll"
+          }
+        }
+      },
+      "OpenAI/2.15.0": {
+        "dependencies": {
+          "System.ClientModel": "1.16.0"
+        },
+        "runtime": {
+          "lib/net10.0/OpenAI.dll": {
+            "assemblyVersion": "2.15.0.0",
+            "fileVersion": "2.15.0.0",
+            "localPath": "OpenAI.dll"
+          }
+        }
+      },
+      "OpenIddict.Abstractions/7.8.0": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Tokens": "8.25.0"
+        },
+        "runtime": {
+          "lib/net10.0/OpenIddict.Abstractions.dll": {
+            "assemblyVersion": "7.8.0.0",
+            "fileVersion": "7.800.26.55374",
+            "localPath": "OpenIddict.Abstractions.dll"
+          }
+        }
+      },
+      "OpenIddict.Core/7.8.0": {
+        "dependencies": {
+          "OpenIddict.Abstractions": "7.8.0"
+        },
+        "runtime": {
+          "lib/net10.0/OpenIddict.Core.dll": {
+            "assemblyVersion": "7.8.0.0",
+            "fileVersion": "7.800.26.55374",
+            "localPath": "OpenIddict.Core.dll"
+          }
+        }
+      },
+      "OpenIddict.EntityFrameworkCore/7.8.0": {
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore.Relational": "11.0.0",
+          "OpenIddict.Core": "7.8.0",
+          "OpenIddict.EntityFrameworkCore.Models": "7.8.0"
+        },
+        "runtime": {
+          "lib/net10.0/OpenIddict.EntityFrameworkCore.dll": {
+            "assemblyVersion": "7.8.0.0",
+            "fileVersion": "7.800.26.55374",
+            "localPath": "OpenIddict.EntityFrameworkCore.dll"
+          }
+        }
+      },
+      "OpenIddict.EntityFrameworkCore.Models/7.8.0": {
+        "runtime": {
+          "lib/net10.0/OpenIddict.EntityFrameworkCore.Models.dll": {
+            "assemblyVersion": "7.8.0.0",
+            "fileVersion": "7.800.26.55374",
+            "localPath": "OpenIddict.EntityFrameworkCore.Models.dll"
+          }
+        }
+      },
+      "QRCoder/1.9.0": {
+        "dependencies": {
+          "System.Drawing.Common": "6.0.0"
+        },
+        "runtime": {
+          "lib/net6.0/QRCoder.dll": {
+            "assemblyVersion": "1.9.0.0",
+            "fileVersion": "1.9.0.0",
+            "localPath": "QRCoder.dll"
+          }
+        }
+      },
+      "Riok.Mapperly/4.3.1": {
+        "runtime": {
+          "lib/netstandard2.0/Riok.Mapperly.Abstractions.dll": {
+            "assemblyVersion": "4.3.1.0",
+            "fileVersion": "4.3.1.0",
+            "localPath": "Riok.Mapperly.Abstractions.dll"
+          }
+        }
+      },
+      "SharpZipLib/1.4.2": {
+        "runtime": {
+          "lib/net6.0/ICSharpCode.SharpZipLib.dll": {
+            "assemblyVersion": "1.4.2.13",
+            "fileVersion": "1.4.2.13",
+            "localPath": "ICSharpCode.SharpZipLib.dll"
+          }
+        }
+      },
+      "SkiaSharp/4.159.0": {
+        "runtime": {
+          "lib/net10.0/SkiaSharp.dll": {
+            "assemblyVersion": "4.159.0.0",
+            "fileVersion": "4.159.0.0",
+            "localPath": "SkiaSharp.dll"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.Linux/4.159.0": {
+        "native": {
+          "runtimes/linux-x64/native/libSkiaSharp.so": {
+            "fileVersion": "0.0.0.0",
+            "localPath": "libSkiaSharp.so"
+          }
+        }
+      },
+      "Stimulsoft.Reports.Engine.NetCore/2026.4.5": {
+        "dependencies": {
+          "Markdig.Signed": "0.38.0",
+          "Microsoft.CodeAnalysis.CSharp": "5.0.0",
+          "Microsoft.CodeAnalysis.Common": "5.0.0",
+          "Microsoft.CodeAnalysis.VisualBasic": "5.0.0",
+          "Microsoft.Data.SqlClient": "5.2.3",
+          "Stimulsoft.Svg.NetCore": "2026.4.5",
+          "System.CodeDom": "10.0.12",
+          "System.Data.Odbc": "10.0.12",
+          "System.Data.OleDb": "10.0.12",
+          "System.Drawing.Common": "6.0.0",
+          "System.Resources.Extensions": "10.0.12"
+        },
+        "runtime": {
+          "lib/net10.0/Stimulsoft.Base.dll": {
+            "assemblyVersion": "2026.4.5.0",
+            "fileVersion": "2026.4.5.0",
+            "localPath": "Stimulsoft.Base.dll"
+          },
+          "lib/net10.0/Stimulsoft.Blockly.dll": {
+            "assemblyVersion": "2026.4.5.0",
+            "fileVersion": "2026.4.5.0",
+            "localPath": "Stimulsoft.Blockly.dll"
+          },
+          "lib/net10.0/Stimulsoft.Data.dll": {
+            "assemblyVersion": "2026.4.5.0",
+            "fileVersion": "2026.4.5.0",
+            "localPath": "Stimulsoft.Data.dll"
+          },
+          "lib/net10.0/Stimulsoft.Drawing.dll": {
+            "assemblyVersion": "2026.4.5.0",
+            "fileVersion": "2026.4.5.0",
+            "localPath": "Stimulsoft.Drawing.dll"
+          },
+          "lib/net10.0/Stimulsoft.Map.dll": {
+            "assemblyVersion": "2026.4.5.0",
+            "fileVersion": "2026.4.5.0",
+            "localPath": "Stimulsoft.Map.dll"
+          },
+          "lib/net10.0/Stimulsoft.Markdown.dll": {
+            "assemblyVersion": "2026.4.5.0",
+            "fileVersion": "2026.4.5.0",
+            "localPath": "Stimulsoft.Markdown.dll"
+          },
+          "lib/net10.0/Stimulsoft.Report.Check.dll": {
+            "assemblyVersion": "2026.4.5.0",
+            "fileVersion": "2026.4.5.0",
+            "localPath": "Stimulsoft.Report.Check.dll"
+          },
+          "lib/net10.0/Stimulsoft.Report.Helper.dll": {
+            "assemblyVersion": "2026.4.5.0",
+            "fileVersion": "2026.4.5.0",
+            "localPath": "Stimulsoft.Report.Helper.dll"
+          },
+          "lib/net10.0/Stimulsoft.Report.dll": {
+            "assemblyVersion": "2026.4.5.0",
+            "fileVersion": "2026.4.5.0",
+            "localPath": "Stimulsoft.Report.dll"
+          },
+          "lib/net10.0/Stimulsoft.System.dll": {
+            "assemblyVersion": "2026.4.5.0",
+            "fileVersion": "2026.4.5.0",
+            "localPath": "Stimulsoft.System.dll"
+          }
+        }
+      },
+      "Stimulsoft.Reports.Web/2026.4.5": {
+        "dependencies": {
+          "Stimulsoft.Reports.Engine.NetCore": "2026.4.5",
+          "System.Configuration.ConfigurationManager": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Stimulsoft.Report.Mvc.NetCore.dll": {
+            "assemblyVersion": "2026.4.5.0",
+            "fileVersion": "2026.4.5.0",
+            "localPath": "Stimulsoft.Report.Mvc.NetCore.dll"
+          },
+          "lib/net10.0/Stimulsoft.Report.Web.dll": {
+            "assemblyVersion": "2026.4.5.0",
+            "fileVersion": "2026.4.5.0",
+            "localPath": "Stimulsoft.Report.Web.dll"
+          },
+          "lib/net10.0/Stimulsoft.Report.WebDesign.dll": {
+            "assemblyVersion": "2026.4.5.0",
+            "fileVersion": "2026.4.5.0",
+            "localPath": "Stimulsoft.Report.WebDesign.dll"
+          },
+          "lib/net10.0/Stimulsoft.System.Web.dll": {
+            "assemblyVersion": "2026.4.5.0",
+            "fileVersion": "2026.4.5.0",
+            "localPath": "Stimulsoft.System.Web.dll"
+          }
+        }
+      },
+      "Stimulsoft.Svg.NetCore/2026.4.5": {
+        "dependencies": {
+          "System.Drawing.Common": "6.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Stimulsoft.Svg.dll": {
+            "assemblyVersion": "2026.4.5.0",
+            "fileVersion": "2026.4.5.0",
+            "localPath": "Stimulsoft.Svg.dll"
+          }
+        }
+      },
+      "System.ClientModel/1.16.0": {
+        "dependencies": {
+          "System.Memory.Data": "10.0.10"
+        },
+        "runtime": {
+          "lib/net10.0/System.ClientModel.dll": {
+            "assemblyVersion": "1.16.0.0",
+            "fileVersion": "1.1600.26.46705",
+            "localPath": "System.ClientModel.dll"
+          }
+        }
+      },
+      "System.CodeDom/10.0.12": {
+        "runtime": {
+          "lib/net10.0/System.CodeDom.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1226.42308",
+            "localPath": "System.CodeDom.dll"
+          }
+        }
+      },
+      "System.Configuration.ConfigurationManager/11.0.0": {
+        "dependencies": {
+          "System.Security.Cryptography.ProtectedData": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/System.Configuration.ConfigurationManager.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Configuration.ConfigurationManager.dll"
+          }
+        }
+      },
+      "System.Data.Odbc/10.0.12": {
+        "runtime": {
+          "runtimes/unix/lib/net10.0/System.Data.Odbc.dll": {
+            "assemblyVersion": "10.0.0.12",
+            "fileVersion": "10.0.1226.42308",
+            "localPath": "System.Data.Odbc.dll"
+          }
+        }
+      },
+      "System.Data.OleDb/10.0.12": {
+        "dependencies": {
+          "System.Configuration.ConfigurationManager": "11.0.0",
+          "System.Diagnostics.PerformanceCounter": "10.0.12"
+        },
+        "runtime": {
+          "lib/net10.0/System.Data.OleDb.dll": {
+            "assemblyVersion": "10.0.0.12",
+            "fileVersion": "10.0.1226.42308",
+            "localPath": "System.Data.OleDb.dll"
+          }
+        }
+      },
+      "System.Diagnostics.PerformanceCounter/10.0.12": {
+        "dependencies": {
+          "System.Configuration.ConfigurationManager": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/System.Diagnostics.PerformanceCounter.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1226.42308",
+            "localPath": "System.Diagnostics.PerformanceCounter.dll"
+          }
+        }
+      },
+      "System.DirectoryServices/11.0.0": {
+        "runtime": {
+          "lib/net11.0/System.DirectoryServices.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.DirectoryServices.dll"
+          }
+        }
+      },
+      "System.DirectoryServices.AccountManagement/11.0.0": {
+        "dependencies": {
+          "System.Configuration.ConfigurationManager": "11.0.0",
+          "System.DirectoryServices": "11.0.0",
+          "System.DirectoryServices.Protocols": "11.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/System.DirectoryServices.AccountManagement.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.DirectoryServices.AccountManagement.dll"
+          }
+        }
+      },
+      "System.DirectoryServices.Protocols/11.0.0": {
+        "runtime": {
+          "runtimes/linux/lib/net11.0/System.DirectoryServices.Protocols.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.DirectoryServices.Protocols.dll"
+          }
+        }
+      },
+      "System.Drawing.Common/6.0.0": {
+        "dependencies": {
+          "Microsoft.Win32.SystemEvents": "6.0.0"
+        },
+        "runtime": {
+          "runtimes/unix/lib/net6.0/System.Drawing.Common.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.21.52210",
+            "localPath": "System.Drawing.Common.dll"
+          }
+        }
+      },
+      "System.Formats.Nrbf/10.0.12": {
+        "runtime": {
+          "lib/net10.0/System.Formats.Nrbf.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1226.42308",
+            "localPath": "System.Formats.Nrbf.dll"
+          }
+        }
+      },
+      "System.IdentityModel.Tokens.Jwt/8.25.0": {
+        "dependencies": {
+          "Microsoft.IdentityModel.JsonWebTokens": "8.25.0",
+          "Microsoft.IdentityModel.Tokens": "8.25.0"
+        },
+        "runtime": {
+          "lib/net10.0/System.IdentityModel.Tokens.Jwt.dll": {
+            "assemblyVersion": "8.25.0.0",
+            "fileVersion": "8.25.0.26320",
+            "localPath": "System.IdentityModel.Tokens.Jwt.dll"
+          }
+        }
+      },
+      "System.Linq.Dynamic.Core/1.7.4": {
+        "runtime": {
+          "lib/net10.0/System.Linq.Dynamic.Core.dll": {
+            "assemblyVersion": "1.7.4.0",
+            "fileVersion": "1.7.4.0",
+            "localPath": "System.Linq.Dynamic.Core.dll"
+          }
+        }
+      },
+      "System.Memory.Data/10.0.10": {
+        "runtime": {
+          "lib/net10.0/System.Memory.Data.dll": {
+            "assemblyVersion": "10.0.0.10",
+            "fileVersion": "10.0.1026.32716",
+            "localPath": "System.Memory.Data.dll"
+          }
+        }
+      },
+      "System.Numerics.Tensors/11.0.1": {
+        "runtime": {
+          "lib/net11.0/System.Numerics.Tensors.dll": {
+            "assemblyVersion": "11.0.0.1",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "System.Numerics.Tensors.dll"
+          }
+        }
+      },
+      "System.Resources.Extensions/10.0.12": {
+        "dependencies": {
+          "System.Formats.Nrbf": "10.0.12"
+        },
+        "runtime": {
+          "lib/net10.0/System.Resources.Extensions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1226.42308",
+            "localPath": "System.Resources.Extensions.dll"
+          }
+        }
+      },
+      "System.Runtime.Caching/8.0.0": {
+        "dependencies": {
+          "System.Configuration.ConfigurationManager": "11.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/System.Runtime.Caching.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103",
+            "localPath": "System.Runtime.Caching.dll"
+          }
+        }
+      },
+      "System.Runtime.Serialization.Formatters/11.0.0": {
+        "runtime": {
+          "lib/net10.0/System.Runtime.Serialization.Formatters.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Runtime.Serialization.Formatters.dll"
+          }
+        }
+      },
+      "System.Security.Cryptography.ProtectedData/11.0.0": {
+        "runtime": {
+          "lib/net11.0/System.Security.Cryptography.ProtectedData.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.Security.Cryptography.ProtectedData.dll"
+          }
+        }
+      },
+      "System.Xml.XPath.XmlDocument/4.7.0": {
+        "runtime": {
+          "lib/net6.0/System.Xml.XPath.XmlDocument.dll": {
+            "assemblyVersion": "4.7.0.0",
+            "fileVersion": "4.700.24.56208",
+            "localPath": "System.Xml.XPath.XmlDocument.dll"
+          }
+        }
+      },
+      "TimeZoneConverter/8.0.1": {
+        "runtime": {
+          "lib/net10.0/TimeZoneConverter.dll": {
+            "assemblyVersion": "8.0.1.0",
+            "fileVersion": "8.0.1.0",
+            "localPath": "TimeZoneConverter.dll"
+          }
+        }
+      },
+      "ZString/2.6.0": {
+        "runtime": {
+          "lib/net7.0/ZString.dll": {
+            "assemblyVersion": "2.6.0.0",
+            "fileVersion": "2.6.0.0",
+            "localPath": "ZString.dll"
+          }
+        }
+      },
+      "Elistech.Platform.Application/16.0.0": {
+        "dependencies": {
+          "Elistech.Platform.Application.Shared": "16.0.0",
+          "Elistech.Platform.Common": "1.0.0",
+          "Elistech.Platform.Core": "16.0.0",
+          "Elistech.Platform.EntityFrameworkCore": "16.0.0",
+          "MiniExcel": "2.0.1",
+          "NPOI": "2.8.1",
+          "Stimulsoft.Reports.Web": "2026.4.5"
+        },
+        "runtime": {
+          "Elistech.Platform.Application.dll": {
+            "assemblyVersion": "16.0.0.0",
+            "fileVersion": "16.0.0.0"
+          }
+        }
+      },
+      "Elistech.Platform.Application.Shared/16.0.0": {
+        "dependencies": {
+          "Abp.Web.Common": "12.1.0",
+          "Elistech.Platform.Core.Shared": "16.0.0"
+        },
+        "runtime": {
+          "Elistech.Platform.Application.Shared.dll": {
+            "assemblyVersion": "16.0.0.0",
+            "fileVersion": "16.0.0.0"
+          }
+        }
+      },
+      "Elistech.Platform.Common/1.0.0": {
+        "dependencies": {
+          "MQTTnet": "5.2.0.1603",
+          "Microsoft.Extensions.Hosting.Systemd": "11.0.1"
+        },
+        "runtime": {
+          "Elistech.Platform.Common.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Elistech.Platform.Core/16.0.0": {
+        "dependencies": {
+          "Abp.AspNetZeroCore": "7.0.0",
+          "Abp.MailKit": "12.1.0",
+          "Abp.Mapperly": "12.1.0",
+          "Abp.Zero.Ldap": "12.1.0",
+          "Abp.ZeroCore.EntityFrameworkCore": "12.1.0",
+          "Abp.ZeroCore.OpenIddict": "12.1.0",
+          "Anthropic": "13.22.0",
+          "Azure.Extensions.AspNetCore.Configuration.Secrets": "1.5.2",
+          "Azure.Identity": "1.21.0",
+          "Castle.Windsor.MsDependencyInjection": "6.0.0",
+          "Elistech.Platform.Core.Shared": "16.0.0",
+          "Microsoft.Bcl.Cryptography": "11.0.1",
+          "Microsoft.Extensions.AI": "11.1.0",
+          "Microsoft.Extensions.AI.OpenAI": "11.1.0",
+          "Microsoft.IdentityModel.Protocols.OpenIdConnect": "8.25.0",
+          "NLog": "6.2.2",
+          "NetTopologySuite": "2.6.0",
+          "QRCoder": "1.9.0",
+          "SkiaSharp": "4.159.0",
+          "SkiaSharp.NativeAssets.Linux": "4.159.0",
+          "System.IdentityModel.Tokens.Jwt": "8.25.0",
+          "TimeZoneConverter": "8.0.1"
+        },
+        "runtime": {
+          "Elistech.Platform.Core.dll": {
+            "assemblyVersion": "16.0.0.0",
+            "fileVersion": "16.0.0.0"
+          }
+        }
+      },
+      "Elistech.Platform.Core.Shared/16.0.0": {
+        "dependencies": {
+          "Abp": "12.1.0",
+          "Abp.Zero.Common": "12.1.0"
+        },
+        "runtime": {
+          "Elistech.Platform.Core.Shared.dll": {
+            "assemblyVersion": "16.0.0.0",
+            "fileVersion": "16.0.0.0"
+          }
+        }
+      },
+      "Elistech.Platform.EntityFrameworkCore/16.0.0": {
+        "dependencies": {
+          "Abp.ZeroCore.OpenIddict.EntityFrameworkCore": "12.1.0",
+          "Elistech.Platform.Core": "16.0.0",
+          "NLog.Extensions.Logging": "6.3.0",
+          "Npgsql.EntityFrameworkCore.PostgreSQL": "11.0.0",
+          "Npgsql.EntityFrameworkCore.PostgreSQL.NetTopologySuite": "11.0.0"
+        },
+        "runtime": {
+          "Elistech.Platform.EntityFrameworkCore.dll": {
+            "assemblyVersion": "16.0.0.0",
+            "fileVersion": "16.0.0.0"
+          }
+        }
+      },
+      "Elistech.SelfShop.AI/1.0.0": {
+        "dependencies": {
+          "Elistech.Platform.Application": "16.0.0",
+          "Elistech.Platform.EntityFrameworkCore": "16.0.0"
+        },
+        "runtime": {
+          "Elistech.SelfShop.AI.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Elistech.SelfShop.Fleet.TelegramBot/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Abp/12.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gM3E6sv/Wx7a/wZgUGYr8XjEijX/fXf1hEf5m00DeAQ7GJFcEZ+cWKE5aX6ZMIUe8bperoZdPmc3Vnr6cvB8YQ==",
+      "path": "abp/12.1.0",
+      "hashPath": "abp.12.1.0.nupkg.sha512"
+    },
+    "Abp.AspNetZeroCore/7.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6FQBXxrKmvB4U5KLNZIj6S+VbrQRWs1VThxqZLLN3rp3KJHMvmdjnjFK2woY6bY8LLgf2HKZHd37zsQzL3EQGw==",
+      "path": "abp.aspnetzerocore/7.0.0",
+      "hashPath": "abp.aspnetzerocore.7.0.0.nupkg.sha512"
+    },
+    "Abp.EntityFramework.Common/12.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gV812HXfkaAmwH2HAOmy9b9EhZyR6Ku5UKG9ASHRZdJTlonVhaiOWJjhZ9k8yGaODt488Y85nY610Dl9QS9xQg==",
+      "path": "abp.entityframework.common/12.1.0",
+      "hashPath": "abp.entityframework.common.12.1.0.nupkg.sha512"
+    },
+    "Abp.EntityFrameworkCore/12.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-F+cUuNQI/oxWCpd1gw7PAwglsQtJDrK9jHV5SNArz5mhhyahackBNPaKulhxz01UPAmNT8X/az5d1pPbXgqQ8w==",
+      "path": "abp.entityframeworkcore/12.1.0",
+      "hashPath": "abp.entityframeworkcore.12.1.0.nupkg.sha512"
+    },
+    "Abp.MailKit/12.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ttq5uEW1be55NNvlZl3jkAqQ7zCDWdzJaL8q6pMhFStVjmON4v5yC2WBzLMwRzLub7iF9IVQUxigEe8UVdvWfA==",
+      "path": "abp.mailkit/12.1.0",
+      "hashPath": "abp.mailkit.12.1.0.nupkg.sha512"
+    },
+    "Abp.Mapperly/12.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Bseqa5VD/1waqNK1sASQtOFZLN1oC9lmw4X7/SdJNXxFYFWjZ6HRjF2iLD1Dnwo/+JoaQhnirwEcgSLtCfafhQ==",
+      "path": "abp.mapperly/12.1.0",
+      "hashPath": "abp.mapperly.12.1.0.nupkg.sha512"
+    },
+    "Abp.Web.Common/12.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uRBZ7cduyadUPZOHzH52vpeqs8SSOiob3j29DOSXLQRmxb3TAJ31efpByq6T2kjGzmXl9v9e1SFi3VxSF3CpHg==",
+      "path": "abp.web.common/12.1.0",
+      "hashPath": "abp.web.common.12.1.0.nupkg.sha512"
+    },
+    "Abp.Zero.Common/12.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bv0pH4u4aPDvIrFBTuxrQ6NMR9+5sYOMLw++CFTdgEBSGtDM7cWV85Z5v3cJbNc8I+RfnFkKppLaJ0M2/X8d+A==",
+      "path": "abp.zero.common/12.1.0",
+      "hashPath": "abp.zero.common.12.1.0.nupkg.sha512"
+    },
+    "Abp.Zero.Ldap/12.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qbNYprS4AjPLK4tpxf0T8yBJcaycEQBCeU/VEMzGWTQmnBMdLoJMHihQQOyvTbu24dcNwpkGdHvmvYCZ3TyY5Q==",
+      "path": "abp.zero.ldap/12.1.0",
+      "hashPath": "abp.zero.ldap.12.1.0.nupkg.sha512"
+    },
+    "Abp.ZeroCore/12.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Eiv0Ygl16gqBnnuz/XEvebZ2ir4wVk11tj9YfCBOG1MMc7Q+irANCVivdM84Jypsa5X208vouEoSEhMR3GbJWg==",
+      "path": "abp.zerocore/12.1.0",
+      "hashPath": "abp.zerocore.12.1.0.nupkg.sha512"
+    },
+    "Abp.ZeroCore.EntityFrameworkCore/12.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0Zdggj1OPEZ+jfYAteaPIs3zhnw7r7FKjVOHellzGWlephgfWZZp2y4TDIjSIfVGKDgeD3JeIF0tf0cIraDoOQ==",
+      "path": "abp.zerocore.entityframeworkcore/12.1.0",
+      "hashPath": "abp.zerocore.entityframeworkcore.12.1.0.nupkg.sha512"
+    },
+    "Abp.ZeroCore.OpenIddict/12.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-W6qq5Jn+6xzD4KNrX/sAv2zzAtQqmi8xihIhneCz4vn09IMhH+RpAEGE/lyfcRFnf/iTYChhRaIq8oUA6AdyCw==",
+      "path": "abp.zerocore.openiddict/12.1.0",
+      "hashPath": "abp.zerocore.openiddict.12.1.0.nupkg.sha512"
+    },
+    "Abp.ZeroCore.OpenIddict.EntityFrameworkCore/12.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4ukBPnK/0ferdErzuQfWz6C0/hOOJclqnm2CK2hZ/eo8PXzOG8yy26iewswsqmz2AK++6VqPb9mYcU5vQBz5Mg==",
+      "path": "abp.zerocore.openiddict.entityframeworkcore/12.1.0",
+      "hashPath": "abp.zerocore.openiddict.entityframeworkcore.12.1.0.nupkg.sha512"
+    },
+    "Anthropic/13.22.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OhWT/HokfULoUgDJF2tcilp97+xW1Nw3mUy/lxLPE7hN7HxwW9EBTZlv79k79bI8uPfzcQza3Ku/himl8tnukw==",
+      "path": "anthropic/13.22.0",
+      "hashPath": "anthropic.13.22.0.nupkg.sha512"
+    },
+    "Azure.Core/1.61.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sns4J9zz7NCpfNYz9rMIly5/TjDkNsTnPAr4nNr0BUBzn6tn6RNOEHOKb7A7DhJj/dEFMSevp3Ye36cUiNmsfg==",
+      "path": "azure.core/1.61.0",
+      "hashPath": "azure.core.1.61.0.nupkg.sha512"
+    },
+    "Azure.Extensions.AspNetCore.Configuration.Secrets/1.5.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VWmWO1Wij7sGNpDk42DkzriVTZwFG6STI0+bbWoZMOSoaodi3bsOvgznrGooaxpkjtYNLDweM517jqnAiE1cHA==",
+      "path": "azure.extensions.aspnetcore.configuration.secrets/1.5.2",
+      "hashPath": "azure.extensions.aspnetcore.configuration.secrets.1.5.2.nupkg.sha512"
+    },
+    "Azure.Identity/1.21.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-GeFv8sGwRKvDKwI2WFy8r0mhmlxEVZg24Sit2NogTjiSO8RVjllWM65OT6e1sKjOvG8V74y7hAbaELUUPjZQSw==",
+      "path": "azure.identity/1.21.0",
+      "hashPath": "azure.identity.1.21.0.nupkg.sha512"
+    },
+    "Azure.Security.KeyVault.Secrets/4.11.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tjpVczILiXTR9bEynSL1JBU80169hGnTECtGsFjnRz9E1xoIhfUsaUTnB79k995zDkOG61hOI+YBtf5bNqgRIQ==",
+      "path": "azure.security.keyvault.secrets/4.11.0",
+      "hashPath": "azure.security.keyvault.secrets.4.11.0.nupkg.sha512"
+    },
+    "BouncyCastle.Cryptography/2.6.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7oWOcvnntmMKNzDLsdxAYqApt+AjpRpP2CShjMfIa3umZ42UQMvH0tl1qAliYPNYO6vTdcGMqnRrCPmsfzTI1w==",
+      "path": "bouncycastle.cryptography/2.6.2",
+      "hashPath": "bouncycastle.cryptography.2.6.2.nupkg.sha512"
+    },
+    "Castle.Core/5.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wHARzQA695jwwKreOzNsq54KiGqKP38tv8hi8e2FXDEC/sA6BtrX90tVPDkOfVu13PbEzr00TCV8coikl+D1Iw==",
+      "path": "castle.core/5.2.1",
+      "hashPath": "castle.core.5.2.1.nupkg.sha512"
+    },
+    "Castle.Core.AsyncInterceptor/2.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1vOovJnbjjoCFbPPNLvLTeiqJwoA+aRXkhXcgCQY0pi1eejGqCegJwl58pIIPH/uKDfUXnPIo7aqSrcXEyEH1Q==",
+      "path": "castle.core.asyncinterceptor/2.1.0",
+      "hashPath": "castle.core.asyncinterceptor.2.1.0.nupkg.sha512"
+    },
+    "Castle.LoggingFacility/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+qW9OcUr2h7aw5UPbzuWtnS9UxUtBbwMCEU0zhmupuAjH4S1Ny2UW5mPSolabJcIdKx5c46eiiaPwDZn/ou3bA==",
+      "path": "castle.loggingfacility/6.0.0",
+      "hashPath": "castle.loggingfacility.6.0.0.nupkg.sha512"
+    },
+    "Castle.Windsor/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yvKY5DXpqWEp7a5Xar9hihAcgVVzBftLqvf/Fo6xd10jAsZUpaAE5WwkuhiiYSA/yVaPzul8rRCvmYLkqh2Hkw==",
+      "path": "castle.windsor/6.0.0",
+      "hashPath": "castle.windsor.6.0.0.nupkg.sha512"
+    },
+    "Castle.Windsor.MsDependencyInjection/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/yaWWcFhc+woZryuWFIykfnKoyHds21tjQOzhHCn10NYSVY+zaMKafh5EhETug1aOg0ea43fAXQ9wvvyzL/Xag==",
+      "path": "castle.windsor.msdependencyinjection/6.0.0",
+      "hashPath": "castle.windsor.msdependencyinjection.6.0.0.nupkg.sha512"
+    },
+    "Enums.NET/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NfGq1iLJZ15XZPgBhjk4Ns1XZ+beaGk6cog6B4LxcROdGoSMdgCJqYXF70P6VTd3dz/vFRY4h1u1lAMqW/DC2w==",
+      "path": "enums.net/5.0.0",
+      "hashPath": "enums.net.5.0.0.nupkg.sha512"
+    },
+    "ExtendedNumerics.BigDecimal/2025.1001.2.129": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+woGT1lsBtwkntOpx2EZbdbySv0aWPefE0vrfvclxVdbi4oa2bbtphFPWgMiQe+kRCPICbfFJwp6w1DuR7Ge2Q==",
+      "path": "extendednumerics.bigdecimal/2025.1001.2.129",
+      "hashPath": "extendednumerics.bigdecimal.2025.1001.2.129.nupkg.sha512"
+    },
+    "JetBrains.Annotations/2026.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-drvAEaI7Xf4wU6dx4UTB9MoZWXZlraaQ0qoeThPQ411FxNhId7QdUTukIC9I8aUHP0ycAaGwZNKqSvfOZQvUlg==",
+      "path": "jetbrains.annotations/2026.2.0",
+      "hashPath": "jetbrains.annotations.2026.2.0.nupkg.sha512"
+    },
+    "MailKit/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PG6hnsklTzd/iK9A6j03OxDOas9mh8zOBkbPzcsLmFOODE8Hw3HTy7HAKiJvVHXNpKc3/KMVG/4QvOAKCBbGhA==",
+      "path": "mailkit/5.0.0",
+      "hashPath": "mailkit.5.0.0.nupkg.sha512"
+    },
+    "Markdig.Signed/0.38.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zfi6kNm5QJnsCGm5a0hMG2qw8juYbOfsS4c1OuTcqkbYQUCdkam6d6Nt7nPIrbV4D+U7sHChidSQlg+ViiMPuw==",
+      "path": "markdig.signed/0.38.0",
+      "hashPath": "markdig.signed.0.38.0.nupkg.sha512"
+    },
+    "MathNet.Numerics.Signed/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PSrHBVMf41SjbhlnpOMnoir8YgkyEJ6/nwxvjYpH+vJCexNcx2ms6zRww5yLVqLet1xLJgZ39swtKRTLhWdnAw==",
+      "path": "mathnet.numerics.signed/5.0.0",
+      "hashPath": "mathnet.numerics.signed.5.0.0.nupkg.sha512"
+    },
+    "Microsoft.Bcl.AsyncInterfaces/10.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Aq7M8lG6BrHeatqKqncVm9m55ec34k6nnfPRLe/PvGg+b/pAsRM2ejofeKmCLjTXMa+5NGXm382f8CG/D5WDow==",
+      "path": "microsoft.bcl.asyncinterfaces/10.0.9",
+      "hashPath": "microsoft.bcl.asyncinterfaces.10.0.9.nupkg.sha512"
+    },
+    "Microsoft.Bcl.Cryptography/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-FC0dFwWQH1P+oaCaHLT0pBYqzkHxEK0O7Ad1faVKx480/BFVw1t3a7q5pmWPVH/DqOsV8F+G+/BViy4oisbTAg==",
+      "path": "microsoft.bcl.cryptography/11.0.1",
+      "hashPath": "microsoft.bcl.cryptography.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.Common/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZXRAdvH6GiDeHRyd3q/km8Z44RoM6FBWHd+gen/la81mVnAdHTEsEkO5J0TCNXBymAcx5UYKt5TvgKBhaLJEow==",
+      "path": "microsoft.codeanalysis.common/5.0.0",
+      "hashPath": "microsoft.codeanalysis.common.5.0.0.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.CSharp/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5DSyJ9bk+ATuDy7fp2Zt0mJStDVKbBoiz1DyfAwSa+k4H4IwykAUcV3URelw5b8/iVbfSaOwkwmPUZH6opZKCw==",
+      "path": "microsoft.codeanalysis.csharp/5.0.0",
+      "hashPath": "microsoft.codeanalysis.csharp.5.0.0.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.VisualBasic/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sUBWvHs2HgHGA+b716dgjS7JiXGen5ntyohAurPLR1ZiZzFp3FlnVA7GrMTqVGdVJTVqiC3c4K8k1bk0gj6IPg==",
+      "path": "microsoft.codeanalysis.visualbasic/5.0.0",
+      "hashPath": "microsoft.codeanalysis.visualbasic.5.0.0.nupkg.sha512"
+    },
+    "Microsoft.Data.SqlClient/5.2.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KtBQ2ZmPrGwIe8W8n3urW8hyDrPQgyNg7sE7T70zi5+Tdre5r5e7aAYMsJTRIKq8Y+wZB4UAfAAnUlK728xWOg==",
+      "path": "microsoft.data.sqlclient/5.2.3",
+      "hashPath": "microsoft.data.sqlclient.5.2.3.nupkg.sha512"
+    },
+    "Microsoft.EntityFrameworkCore/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1zGKYhZMHG9gIfC89cC2QKM6DpNotDglm+UzYEV9dAWyLwJI8kLx+yfjAQVpC83iUzvr9y+1HJ0HZ8cOaosBXA==",
+      "path": "microsoft.entityframeworkcore/11.0.0",
+      "hashPath": "microsoft.entityframeworkcore.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.EntityFrameworkCore.Abstractions/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-iL0D3Dohk6bNYIHSM3VhvDXrJ+WXs7yMBVv+4L1ozxbsDmohG0T3ogd0mLgWBofu49BHGOgfFKgSGLsOirsjoQ==",
+      "path": "microsoft.entityframeworkcore.abstractions/11.0.0",
+      "hashPath": "microsoft.entityframeworkcore.abstractions.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.EntityFrameworkCore.Relational/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yGS+J269mYUl8V17rHWaeFDySoUnGdiugIzszlNZr0F2+JirFatQyw2s2He92wyYIuy/Y3Yv3QLdq/HdTSj7cA==",
+      "path": "microsoft.entityframeworkcore.relational/11.0.0",
+      "hashPath": "microsoft.entityframeworkcore.relational.11.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.AI/11.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Rst5gVdfCSwfd1/gk7XxtYjuSYLKGobCah8fvPbBkVL5yonD2DCgkeahcAziBijNvEyiiJFiehClkeDEGtrYiQ==",
+      "path": "microsoft.extensions.ai/11.1.0",
+      "hashPath": "microsoft.extensions.ai.11.1.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.AI.Abstractions/11.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-LM+MEQoOk7r+QPXSWPePg6WY9qYKLa2kDyzsV6lkpoMCSifrrO5+XlqFmOPKRnqRQKjssVznBtRc2KkAC9U23A==",
+      "path": "microsoft.extensions.ai.abstractions/11.1.0",
+      "hashPath": "microsoft.extensions.ai.abstractions.11.1.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.AI.OpenAI/11.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-t7U4HjjX1obcJFbNqjc2NIsXd3OuT64KS/5LRrTx+JqtGlab5BtVwwFKyMJGdAvNiV96YvVbZsIgZTVeAdaHJQ==",
+      "path": "microsoft.extensions.ai.openai/11.1.0",
+      "hashPath": "microsoft.extensions.ai.openai.11.1.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyModel/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-TD5QHg98m3+QhgEV1YVoNMl5KtBw/4rjfxLHO0e/YV9bPUBDKntApP4xdrVtGgCeQZHVfC2EXIGsdpRNrr87Pg==",
+      "path": "microsoft.extensions.dependencymodel/6.0.0",
+      "hashPath": "microsoft.extensions.dependencymodel.6.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Hosting.Systemd/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8zbsMIXmXPjXoVNx0BcFt1nq12wR+RyZepvQa5V8iYAl49ZbPSgQMZ4MR5koyXEXTPg0LQpI23ZueI//afrNrw==",
+      "path": "microsoft.extensions.hosting.systemd/11.0.1",
+      "hashPath": "microsoft.extensions.hosting.systemd.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Identity.Client/4.84.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Va9FjmABSgj/lcUfHH0pBNQkmS7SNyepz2ERV7Yynp6QgEYpFdSqR6Vzy1WWipN8GS5pBHuXoZbqaDWuARCrHQ==",
+      "path": "microsoft.identity.client/4.84.2",
+      "hashPath": "microsoft.identity.client.4.84.2.nupkg.sha512"
+    },
+    "Microsoft.Identity.Client.Extensions.Msal/4.84.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+D98LaU3dOu/Nzs6kgbBJapMvH7iwYcAeC99XwSkpmEadsPv6rozecOl9P6m4A3RfpOuPt9e6J6TwwUUp3+M4w==",
+      "path": "microsoft.identity.client.extensions.msal/4.84.2",
+      "hashPath": "microsoft.identity.client.extensions.msal.4.84.2.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Abstractions/8.25.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Su5wiPvKLl+KdDKA1X7+Wz7LvFGA+h2c9xoJ1MmeHZ7VET81gn1eTSfgHDYz2FuAMJAAmd03/Nr+Xo//x9oWYw==",
+      "path": "microsoft.identitymodel.abstractions/8.25.0",
+      "hashPath": "microsoft.identitymodel.abstractions.8.25.0.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.JsonWebTokens/8.25.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-++8ZR14h98rpr1RLQ2tInp5WQ3l5jYr8FKm2qsl9V4Mjmgsd0oqazo42gWZg280xaXdTkMGBfHNWND14fp/yjg==",
+      "path": "microsoft.identitymodel.jsonwebtokens/8.25.0",
+      "hashPath": "microsoft.identitymodel.jsonwebtokens.8.25.0.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Logging/8.25.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0mvUTes3Ep4GJJV1lEd/IMn8Ymd55YHI4F6KtF9dOYEDVuj8csCoF2PioiiiX8Ng6PFcL9iH1hXBE1C9zVaLhA==",
+      "path": "microsoft.identitymodel.logging/8.25.0",
+      "hashPath": "microsoft.identitymodel.logging.8.25.0.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Protocols/8.25.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Wv3hn0tIXGr4iEIeWGuF1IimeYNt9dxuK+1Sx5T+EnlcxpR5hoti/yT26X3HdC0dREKgA1sfJiJiHyv/ir2fiQ==",
+      "path": "microsoft.identitymodel.protocols/8.25.0",
+      "hashPath": "microsoft.identitymodel.protocols.8.25.0.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Protocols.OpenIdConnect/8.25.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ffPXk/tjOS4DdoDO2f5gaOT5JUgEGz5nEnjPcrh4kuadCAQy8/LSCkihIBPwPHH98Uu148SCBB5YnmFlfOdXrQ==",
+      "path": "microsoft.identitymodel.protocols.openidconnect/8.25.0",
+      "hashPath": "microsoft.identitymodel.protocols.openidconnect.8.25.0.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Tokens/8.25.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mW6KmgkJlnD6TpHeRzaevgHdpCMsHAqA3/u6E7f/LBMvuzwDzxfvVpp/M0UOZxcF0ozL/6ZuzeMvngqCi9Bdxg==",
+      "path": "microsoft.identitymodel.tokens/8.25.0",
+      "hashPath": "microsoft.identitymodel.tokens.8.25.0.nupkg.sha512"
+    },
+    "Microsoft.IO.RecyclableMemoryStream/3.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-s/s20YTVY9r9TPfTrN5g8zPF1YhwxyqO6PxUkrYTGI2B+OGPe9AdajWZrLhFqXIvqIW23fnUE4+ztrUWNU1+9g==",
+      "path": "microsoft.io.recyclablememorystream/3.0.1",
+      "hashPath": "microsoft.io.recyclablememorystream.3.0.1.nupkg.sha512"
+    },
+    "Microsoft.ML.OnnxRuntime/1.32.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3O3isLjl6ChjMvzZMt3in+uUymFxQK5+vd1UuSShmbUjHezHXgcze6KF5NquC/uPuL/++0CpI7qUBRrf+g1ezg==",
+      "path": "microsoft.ml.onnxruntime/1.32.0",
+      "hashPath": "microsoft.ml.onnxruntime.1.32.0.nupkg.sha512"
+    },
+    "Microsoft.ML.OnnxRuntime.Managed/1.32.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ApCfJdeUnrO4v+9KWtxnm/Uk3UlzdbNqGb64uBXh85RToxYbW1COJM/avDj3INNTwfEE6LUIWaJIxov0YWNa1g==",
+      "path": "microsoft.ml.onnxruntime.managed/1.32.0",
+      "hashPath": "microsoft.ml.onnxruntime.managed.1.32.0.nupkg.sha512"
+    },
+    "Microsoft.ML.Tokenizers/3.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0fee9Ydsd6zmq2ofM5cKeV/CzvEjzPbgwuqWyU3+imlDgbGA6DjnxTK13Gb0IyS9PPYdGphq+mILBcQvF+Z95A==",
+      "path": "microsoft.ml.tokenizers/3.0.0",
+      "hashPath": "microsoft.ml.tokenizers.3.0.0.nupkg.sha512"
+    },
+    "Microsoft.SqlServer.Server/1.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-N4KeF3cpcm1PUHym1RmakkzfkEv3GRMyofVv40uXsQhCQeglr2OHNcUk2WOG51AKpGO8ynGpo9M/kFXSzghwug==",
+      "path": "microsoft.sqlserver.server/1.0.0",
+      "hashPath": "microsoft.sqlserver.server.1.0.0.nupkg.sha512"
+    },
+    "Microsoft.Win32.SystemEvents/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hqTM5628jSsQiv+HGpiq3WKBl2c8v1KZfby2J6Pr7pEPlK9waPdgEO6b8A/+/xn/yZ9ulv8HuqK71ONy2tg67A==",
+      "path": "microsoft.win32.systemevents/6.0.0",
+      "hashPath": "microsoft.win32.systemevents.6.0.0.nupkg.sha512"
+    },
+    "MimeKit.Core/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0RLaVyex/BjUGqiw9xtGwzyCMaBcsu33Rth61bDCeVeQaaQK7tjcy4TA+nHKTqwUdp4OGd+gnhuq2fuR+c20qA==",
+      "path": "mimekit.core/5.0.0",
+      "hashPath": "mimekit.core.5.0.0.nupkg.sha512"
+    },
+    "MiniExcel/2.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-O/2rZSW1bdVoh2TgFhdRdZP/tP6WPYPLoAsrXgAYj/5LPDcis66ujc2IxaEUWqA2MoLnn+aXxzqwfmFVRQNjOQ==",
+      "path": "miniexcel/2.0.1",
+      "hashPath": "miniexcel.2.0.1.nupkg.sha512"
+    },
+    "MiniExcel.Core/2.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-THe8j1xqrPPSB4im4ATqOW14vPo2SkYhazkZ6FTaZzUW8N4FpjVNir2Ge/kO8bZQdojSXXN2FfO0BsVzFMAWEg==",
+      "path": "miniexcel.core/2.0.1",
+      "hashPath": "miniexcel.core.2.0.1.nupkg.sha512"
+    },
+    "MiniExcel.Csv/2.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Go5PMT1cL6m3uDCL6+hqjFHF4AeNiiQHs3bd9VDTXFYDYNV91fmjgGqHdvv5tHr1pDlmAayzQjbZb3fGHR3GaA==",
+      "path": "miniexcel.csv/2.0.1",
+      "hashPath": "miniexcel.csv.2.0.1.nupkg.sha512"
+    },
+    "MiniExcel.OpenXml/2.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Wq8XtVNs/ozA32JfdPy8DQG1d7PPdL2EzDOCRlECOOlIiLs4fJvefNJCI+2LrWeOUDzqafMtW0PeB77NEeJj2g==",
+      "path": "miniexcel.openxml/2.0.1",
+      "hashPath": "miniexcel.openxml.2.0.1.nupkg.sha512"
+    },
+    "MQTTnet/5.2.0.1603": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-iNuWVo/568aRo2ExEN2qkC4J5b07ckKqt+9Uok2kIbbK7PMBsXvYiKVENPHmOBWFB5ExhlNQb/qQ8M9/IYRTdQ==",
+      "path": "mqttnet/5.2.0.1603",
+      "hashPath": "mqttnet.5.2.0.1603.nupkg.sha512"
+    },
+    "NetTopologySuite/2.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1B1OTacTd4QtFyBeuIOcThwSSLUdRZU3bSFIwM8vk36XiZlBMi3K36u74e4OqwwHRHUuJC1PhbDx4hyI266X1Q==",
+      "path": "nettopologysuite/2.6.0",
+      "hashPath": "nettopologysuite.2.6.0.nupkg.sha512"
+    },
+    "NetTopologySuite.IO.PostGis/2.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3W8XTFz8iP6GQ5jDXK1/LANHiU+988k1kmmuPWNKcJLpmSg6CvFpbTpz+s4+LBzkAp64wHGOldSlkSuzYfrIKA==",
+      "path": "nettopologysuite.io.postgis/2.1.0",
+      "hashPath": "nettopologysuite.io.postgis.2.1.0.nupkg.sha512"
+    },
+    "Newtonsoft.Json/13.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pdgNNMai3zv51W5aq268sujXUyx7SNdE2bj1wZcWjAQrKMFZV260lbqYop1d2GM67JI1huLRwxo9ZqnfF/lC6A==",
+      "path": "newtonsoft.json/13.0.4",
+      "hashPath": "newtonsoft.json.13.0.4.nupkg.sha512"
+    },
+    "Nito.AsyncEx.Context/5.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rMwL7Nj3oNyvFu/jxUzQ/YBobEkM2RQHe+5mpCDRyq6mfD7vCj7Z3rjB6XgpM6Mqcx1CA2xGv0ascU/2Xk8IIg==",
+      "path": "nito.asyncex.context/5.1.2",
+      "hashPath": "nito.asyncex.context.5.1.2.nupkg.sha512"
+    },
+    "Nito.AsyncEx.Coordination/5.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QMyUfsaxov//0ZMbOHWr9hJaBFteZd66DV1ay4J5wRODDb8+K/uHC7+3VsOflo6SVw/29mu8OWZp8vMDSuzc0w==",
+      "path": "nito.asyncex.coordination/5.1.2",
+      "hashPath": "nito.asyncex.coordination.5.1.2.nupkg.sha512"
+    },
+    "Nito.AsyncEx.Tasks/5.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jEkCfR2/M26OK/U4G7SEN063EU/F4LiVA06TtpZILMdX/quIHCg+wn31Zerl2LC+u1cyFancjTY3cNAr2/89PA==",
+      "path": "nito.asyncex.tasks/5.1.2",
+      "hashPath": "nito.asyncex.tasks.5.1.2.nupkg.sha512"
+    },
+    "Nito.Collections.Deque/1.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CU0/Iuv5VDynK8I8pDLwkgF0rZhbQoZahtodfL0M3x2gFkpBRApKs8RyMyNlAi1mwExE4gsmqQXk4aFVvW9a4Q==",
+      "path": "nito.collections.deque/1.1.1",
+      "hashPath": "nito.collections.deque.1.1.1.nupkg.sha512"
+    },
+    "Nito.Disposables/2.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6sZ5uynQeAE9dPWBQGKebNmxbY4xsvcc5VplB5WkYEESUS7oy4AwnFp0FhqxTSKm/PaFrFqLrYr696CYN8cugg==",
+      "path": "nito.disposables/2.2.1",
+      "hashPath": "nito.disposables.2.2.1.nupkg.sha512"
+    },
+    "NLog/6.2.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Hoxigm/d7wY/+y4y2ILF2ERSojhxgLd8ASBZQbrnm52jB5NHkF4AWW5tZzMxJ/HTOp0bLwClGOokrA31iSXuMA==",
+      "path": "nlog/6.2.2",
+      "hashPath": "nlog.6.2.2.nupkg.sha512"
+    },
+    "NLog.Extensions.Logging/6.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZTgiFC5LrNp32CrgqfOf2CIQmfIVEh2/E2IknNu1c/AofW/Gi7J+rEpIa7yAJoH+BTb1RX13D3XZ4HB0LKzT5A==",
+      "path": "nlog.extensions.logging/6.3.0",
+      "hashPath": "nlog.extensions.logging.6.3.0.nupkg.sha512"
+    },
+    "Npgsql/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ozQ8GJcEAiW6XSKz2RUpdJDvM4l380BdHx/MRB7QJHL2cTH/0js7f/cisCaYMrZvVUj4/HIW80UjXxI+ikQQzQ==",
+      "path": "npgsql/11.0.0",
+      "hashPath": "npgsql.11.0.0.nupkg.sha512"
+    },
+    "Npgsql.EntityFrameworkCore.PostgreSQL/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qis2Q6aRq8AeHhDBqrXialkhpvCS3PgRk3pZFqE4bDFpXa0wFD51pGK95g/9wbZAS2vEJECYR0Txzt+KpfXf4w==",
+      "path": "npgsql.entityframeworkcore.postgresql/11.0.0",
+      "hashPath": "npgsql.entityframeworkcore.postgresql.11.0.0.nupkg.sha512"
+    },
+    "Npgsql.EntityFrameworkCore.PostgreSQL.NetTopologySuite/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hrLyoKgDHE2Wmw14ibigGl4MspfavBo5n2WqjgbvZ52eBnZ7ao1ZFyreGwT7eUXHxt2nRbx86Tdi7M7I7aEo7Q==",
+      "path": "npgsql.entityframeworkcore.postgresql.nettopologysuite/11.0.0",
+      "hashPath": "npgsql.entityframeworkcore.postgresql.nettopologysuite.11.0.0.nupkg.sha512"
+    },
+    "Npgsql.NetTopologySuite/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zVBn87xjPtDmrGNOVyVO7IPPN1dW0l5zbgU4NaJYeTKitfPUi+ea/n0kNhZdFDxXYqe3JqXwbLyvtqZ6pAi7MQ==",
+      "path": "npgsql.nettopologysuite/11.0.0",
+      "hashPath": "npgsql.nettopologysuite.11.0.0.nupkg.sha512"
+    },
+    "NPOI/2.8.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0Zxx/o+Qc0UkQqcpnzFuDWBfIsX5PO3WKbQopCQMB+8He80EHBR/1OItn/2J7RZLkqYeDqYto/rppxPJKrJBmQ==",
+      "path": "npoi/2.8.1",
+      "hashPath": "npoi.2.8.1.nupkg.sha512"
+    },
+    "NUglify/1.23.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sz5UrtX6v/Q27Fwhb4SomREY3ME/yALu0B3LVNpkQyO59xlIy25f2Xeaiz91+eA9ImTe1Kvnb9AxsJIPL8Me2A==",
+      "path": "nuglify/1.23.6",
+      "hashPath": "nuglify.1.23.6.nupkg.sha512"
+    },
+    "OpenAI/2.15.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-04Lvp/guze35OdYsEcQY58SmSCBWCEDCGkiLiTQXDJy5L3d20n7I/zg94ry9hQ5c4dMDF1ASqlxD/IIMy47gFg==",
+      "path": "openai/2.15.0",
+      "hashPath": "openai.2.15.0.nupkg.sha512"
+    },
+    "OpenIddict.Abstractions/7.8.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sZYIldgCPse6qzl8GURqQgD8dCnnGzJndSwHYYv+13PECz9POUcFBnEnPZhzXRn/dY7dC7ALBud90jMrGa6dHQ==",
+      "path": "openiddict.abstractions/7.8.0",
+      "hashPath": "openiddict.abstractions.7.8.0.nupkg.sha512"
+    },
+    "OpenIddict.Core/7.8.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-i4ZjcZ4PHxuNWuIbyh1doUTHY89+fbtxdBdimBEgqd1RPQV+N6e8HrmcQXYLs80fvnoTxLauTb4Rh/kTlP+h0g==",
+      "path": "openiddict.core/7.8.0",
+      "hashPath": "openiddict.core.7.8.0.nupkg.sha512"
+    },
+    "OpenIddict.EntityFrameworkCore/7.8.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-a/06kBSNmiyl8tKeqvVDyf5HUeaxEWDAL/Qg+NqIPvu2eiTJ7/T97UM4EkDao/uNIDFv1sCCxlLGeQ8ekMIcAA==",
+      "path": "openiddict.entityframeworkcore/7.8.0",
+      "hashPath": "openiddict.entityframeworkcore.7.8.0.nupkg.sha512"
+    },
+    "OpenIddict.EntityFrameworkCore.Models/7.8.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hDH51NOYcedXxfG/hHtz6nVFPdj57EnDleT1f95at5DQwUDDzfmkBMHYh2bSawK7UgmEF37juM4kjjZGlyf/ig==",
+      "path": "openiddict.entityframeworkcore.models/7.8.0",
+      "hashPath": "openiddict.entityframeworkcore.models.7.8.0.nupkg.sha512"
+    },
+    "QRCoder/1.9.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5hLj/PNkFnIcSk9VOJzhBgspByhSkBtF0tAJpWyLOXqZ0c2WE2H8YTWEEOArLkjwXZh5LHfpoqjDwomrJq0mGA==",
+      "path": "qrcoder/1.9.0",
+      "hashPath": "qrcoder.1.9.0.nupkg.sha512"
+    },
+    "Riok.Mapperly/4.3.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oSE+OVLHyiojrws0QVbQaAT2YKsYbyHqJXPdV7EhGseR/dYgeWS2x1T5qY5I4E+RJkJqMSG+FyZOq4SljWgJWQ==",
+      "path": "riok.mapperly/4.3.1",
+      "hashPath": "riok.mapperly.4.3.1.nupkg.sha512"
+    },
+    "SharpZipLib/1.4.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yjj+3zgz8zgXpiiC3ZdF/iyTBbz2fFvMxZFEBPUcwZjIvXOf37Ylm+K58hqMfIBt5JgU/Z2uoUS67JmTLe973A==",
+      "path": "sharpziplib/1.4.2",
+      "hashPath": "sharpziplib.1.4.2.nupkg.sha512"
+    },
+    "SkiaSharp/4.159.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8vtRQYuOVdK9PzZ4R9bdyc9JCDclakO1JmMMSR90ODDaLnPRd1+7R3nAjCNWMIBJfsmPZ9hJNK356o3TETE6RQ==",
+      "path": "skiasharp/4.159.0",
+      "hashPath": "skiasharp.4.159.0.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.Linux/4.159.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gnBYeymB1iHntdZJEDEOcELRGjZnXRypMLTvL2xVg73AOFJpasPsdhhjd+eZNuhougZTfUeMty1SqW4Zrafz5A==",
+      "path": "skiasharp.nativeassets.linux/4.159.0",
+      "hashPath": "skiasharp.nativeassets.linux.4.159.0.nupkg.sha512"
+    },
+    "Stimulsoft.Reports.Engine.NetCore/2026.4.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nvytjnt6kyHbLSKLtqojxJFGCNA4eQO/frbCQlDJONbWNHzTV5tSmm9Ugq7rv7QlxTBuGart/5qvw9e7XgMMfQ==",
+      "path": "stimulsoft.reports.engine.netcore/2026.4.5",
+      "hashPath": "stimulsoft.reports.engine.netcore.2026.4.5.nupkg.sha512"
+    },
+    "Stimulsoft.Reports.Web/2026.4.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-r6OoRtfROvfM8qjMbOLvLHMWk/UA2BWInlJ7LUXmb2wB1wANYZzwne0Tyqz2o7wyiyn3c8Bg8Jl6gKZFouuRxA==",
+      "path": "stimulsoft.reports.web/2026.4.5",
+      "hashPath": "stimulsoft.reports.web.2026.4.5.nupkg.sha512"
+    },
+    "Stimulsoft.Svg.NetCore/2026.4.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JZyA8Ne2+1FS+p5Qun/cY2PssnFS/PWJsjH1Y3J2JomLrCngb2gn+N3jgU8ZJ5poUMtNl0uBiysO2NzgvHoO+Q==",
+      "path": "stimulsoft.svg.netcore/2026.4.5",
+      "hashPath": "stimulsoft.svg.netcore.2026.4.5.nupkg.sha512"
+    },
+    "System.ClientModel/1.16.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vLljZON+8lXDUtsPP8uwsPvsBSQaUHhh8NvB+D9TQsXu5n622RLtuLyZAcyIFc98b8ixrwD0AhzUQhtg2NwJnQ==",
+      "path": "system.clientmodel/1.16.0",
+      "hashPath": "system.clientmodel.1.16.0.nupkg.sha512"
+    },
+    "System.CodeDom/10.0.12": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Kk3yEavoGHXCAFTLLegxztgSdj24JrkAHelwgWnu+YMFxezcU2DbABEOOIMdy04PExUtKQtlazaKqo0qSa1X6A==",
+      "path": "system.codedom/10.0.12",
+      "hashPath": "system.codedom.10.0.12.nupkg.sha512"
+    },
+    "System.Configuration.ConfigurationManager/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-EECIyxAPpkd/qek46ZGH/EyfEJHLS5BUxi627flzzoNsO6e4dpLC68Xj8Nl+YxFcfzBMWLu9/tyRKufbTshBAQ==",
+      "path": "system.configuration.configurationmanager/11.0.0",
+      "hashPath": "system.configuration.configurationmanager.11.0.0.nupkg.sha512"
+    },
+    "System.Data.Odbc/10.0.12": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3ceyNfwX5JYE/FguDlbkC2hAjnpls48tNWi05uWLo4csQh3EcPRdFiMMm+zUiqz2AH9X2iHzKN8RnpdG+96pjg==",
+      "path": "system.data.odbc/10.0.12",
+      "hashPath": "system.data.odbc.10.0.12.nupkg.sha512"
+    },
+    "System.Data.OleDb/10.0.12": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-IwdlDOFT+aVvq95Stb0+hX/L7id9eGOiYsfsbPQsComFWQQL9XoShkcx8qF/nhWL+/0sQgBfM0Yv9eB07/olYg==",
+      "path": "system.data.oledb/10.0.12",
+      "hashPath": "system.data.oledb.10.0.12.nupkg.sha512"
+    },
+    "System.Diagnostics.PerformanceCounter/10.0.12": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KnKUtQdlT2rkPwwqSkLgltzmF0TA8fVIVLon4ApETc6dDFlQv3Bk7FdUhZQI/SYD4CnoY7UpsNX1VobRs6sbGQ==",
+      "path": "system.diagnostics.performancecounter/10.0.12",
+      "hashPath": "system.diagnostics.performancecounter.10.0.12.nupkg.sha512"
+    },
+    "System.DirectoryServices/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2ETbE7cus83JnClSff9TVRiTyo6NW0OcehK59vIxbecY7if9Dw0XYsSG8aiX2NOhMqbbIejP5ZzRhBGObvEzWQ==",
+      "path": "system.directoryservices/11.0.0",
+      "hashPath": "system.directoryservices.11.0.0.nupkg.sha512"
+    },
+    "System.DirectoryServices.AccountManagement/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XyqedAwcDdqdXjx2Q5XImXRgAN081ELrz0iINPmEypSXTpVGFhqU1kTDoq2fo23Ar+e8Mu5bf6yFwaH+UsNPfw==",
+      "path": "system.directoryservices.accountmanagement/11.0.0",
+      "hashPath": "system.directoryservices.accountmanagement.11.0.0.nupkg.sha512"
+    },
+    "System.DirectoryServices.Protocols/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gmes+wSLYzyp0lh05nIox1qhWAHt71GKWHycDRhkwgULlaSRh5icX9SuGMooLQ9N95Bn21iJkPFy3mqfBvPUrw==",
+      "path": "system.directoryservices.protocols/11.0.0",
+      "hashPath": "system.directoryservices.protocols.11.0.0.nupkg.sha512"
+    },
+    "System.Drawing.Common/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NfuoKUiP2nUWwKZN6twGqXioIe1zVD0RIj2t976A+czLHr2nY454RwwXs6JU9Htc6mwqL6Dn/nEL3dpVf2jOhg==",
+      "path": "system.drawing.common/6.0.0",
+      "hashPath": "system.drawing.common.6.0.0.nupkg.sha512"
+    },
+    "System.Formats.Nrbf/10.0.12": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-J7c0zqHgdUIrzXU8ko5ft5McUBK6AI0Dcgav6QvGcFvbB21trihIrxYAXMv3tEdkmVqJwow1RXWtoZ9aO95umw==",
+      "path": "system.formats.nrbf/10.0.12",
+      "hashPath": "system.formats.nrbf.10.0.12.nupkg.sha512"
+    },
+    "System.IdentityModel.Tokens.Jwt/8.25.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-U+k7OUddECAW1A+6WK4qMMTMIc6oXPlEEgJwT4xFJ9xYzQF56UI/UgWIsBAzWLE8WoNdpyx/mDclkEMjUh9fJg==",
+      "path": "system.identitymodel.tokens.jwt/8.25.0",
+      "hashPath": "system.identitymodel.tokens.jwt.8.25.0.nupkg.sha512"
+    },
+    "System.Linq.Dynamic.Core/1.7.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2VJGKUdPjA59aqv/ehvBS+oVoFQqqsiVZlbcyDmuwypgy96Ss1/b8U13Yufk0TXtzveMWAPQAfnZzH+bs1r7Vw==",
+      "path": "system.linq.dynamic.core/1.7.4",
+      "hashPath": "system.linq.dynamic.core.1.7.4.nupkg.sha512"
+    },
+    "System.Memory.Data/10.0.10": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-roR+5AeOpflUxJQlqSfsZs/Bvi1uw4KBuTkIgF1e8l0RdalG4AUn84+sjJLclEfOV85gAjc8+Pp540qjDE5UIg==",
+      "path": "system.memory.data/10.0.10",
+      "hashPath": "system.memory.data.10.0.10.nupkg.sha512"
+    },
+    "System.Numerics.Tensors/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uPSmX+cg54OfWRVcMgadiGC7UaZ4GE06YraiR0AFKbwafCq95qCJq+apW7BU2cgN3CDp4jJhKNCStTukRSeX9Q==",
+      "path": "system.numerics.tensors/11.0.1",
+      "hashPath": "system.numerics.tensors.11.0.1.nupkg.sha512"
+    },
+    "System.Resources.Extensions/10.0.12": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-g+md0uklu5Zmm9DxgMOobKRheIZIDfmxhe7RN9PTnr1PiozfV7+4yQSqdL3Xa8Sv8fr6GGr2UJrd4C3gjQs7/w==",
+      "path": "system.resources.extensions/10.0.12",
+      "hashPath": "system.resources.extensions.10.0.12.nupkg.sha512"
+    },
+    "System.Runtime.Caching/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4TmlmvGp4kzZomm7J2HJn6IIx0UUrQyhBDyb5O1XiunZlQImXW+B8b7W/sTPcXhSf9rp5NR5aDtQllwbB5elOQ==",
+      "path": "system.runtime.caching/8.0.0",
+      "hashPath": "system.runtime.caching.8.0.0.nupkg.sha512"
+    },
+    "System.Runtime.Serialization.Formatters/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QQV4/uSEtH7GEqUu+nJZNMtWbW0ZzKrscWVIirKMCemtokC7rP+4vYsQiajuNBf3i5C7/U550WOzvK2eYSeQJA==",
+      "path": "system.runtime.serialization.formatters/11.0.0",
+      "hashPath": "system.runtime.serialization.formatters.11.0.0.nupkg.sha512"
+    },
+    "System.Security.Cryptography.ProtectedData/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-iS9iyAMwLDPFBzTdcREDkzRBYmwy7aENYl7EXxAvnNJNCbl7+UVRgJfWaVLtVjSeDmT3JIItgGODmuAPljXFww==",
+      "path": "system.security.cryptography.protecteddata/11.0.0",
+      "hashPath": "system.security.cryptography.protecteddata.11.0.0.nupkg.sha512"
+    },
+    "System.Xml.XPath.XmlDocument/4.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kL+am9qAw0L8zBd5YnuFwddnroHMuHrXyBHpY+1HcXAINryawyH6/ykpw7nfWxbb9tPXkFXvqiFiRcBdYEZ6zw==",
+      "path": "system.xml.xpath.xmldocument/4.7.0",
+      "hashPath": "system.xml.xpath.xmldocument.4.7.0.nupkg.sha512"
+    },
+    "TimeZoneConverter/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-d+svH8alqTWfqci5L/bWW9Tqx4JbkNUBPQotw+Z5SL8kXYiifYW0323KgFAct3BgHRHZCCPudeNYSLXQ9pfVew==",
+      "path": "timezoneconverter/8.0.1",
+      "hashPath": "timezoneconverter.8.0.1.nupkg.sha512"
+    },
+    "ZString/2.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XE8a+11nZg0LRaf+RGABEWaHIf8yGd5w8v/Ra1iWxMBmAVzwuKbW7G21mS0U7w7sh1lYcgckInWGgnz4qyET8A==",
+      "path": "zstring/2.6.0",
+      "hashPath": "zstring.2.6.0.nupkg.sha512"
+    },
+    "Elistech.Platform.Application/16.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Elistech.Platform.Application.Shared/16.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Elistech.Platform.Common/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Elistech.Platform.Core/16.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Elistech.Platform.Core.Shared/16.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Elistech.Platform.EntityFrameworkCore/16.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Elistech.SelfShop.AI/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

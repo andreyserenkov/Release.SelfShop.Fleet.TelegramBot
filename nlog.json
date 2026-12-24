@@ -1,0 +1,32 @@
+{
+    "NLog": {
+        "targets": {
+            "async": true,
+            "allfile": {
+                "type": "File",
+                "fileName": "/var/log/selfshop-telegram-bot/log-${shortdate}.log",
+                "archiveAboveSize": 209715200,
+                "layout": "${longdate}|${logger}|${uppercase:${level}}|${message} ${exception:format=tostring}"
+            },
+            "dialogs": {
+                "type": "File",
+                "fileName": "/var/log/selfshop-telegram-bot/dialogs-${shortdate}.log",
+                "archiveAboveSize": 209715200,
+                "maxArchiveFiles": 90,
+                "layout": "${longdate}|${scopenested}|${message} ${exception:format=tostring}"
+            },
+            "console": {
+                "type": "Console",
+                "layout": "${longdate}|${logger}|${level}|${message} ${exception:format=tostring}"
+            }
+        },
+        "rules": [
+            { "logger": "Microsoft.EntityFrameworkCore.*", "maxLevel": "Info", "final": true },
+            { "logger": "Elistech.SelfShop.Fleet.TelegramBot.AnswerService", "minLevel": "Info", "writeTo": "dialogs" },
+            { "logger": "Elistech.SelfShop.AI.LlmAgent", "minLevel": "Info", "writeTo": "dialogs" },
+            { "logger": "Elistech.SelfShop.Fleet.TelegramBot.AnswerService", "maxLevel": "Info", "final": true },
+            { "logger": "Elistech.SelfShop.AI.LlmAgent", "maxLevel": "Info", "final": true },
+            { "logger": "*", "minLevel": "Info", "writeTo": "allfile,console" }
+        ]
+    }
+}
