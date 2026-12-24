@@ -4,13 +4,13 @@
             "async": true,
             "allfile": {
                 "type": "File",
-                "fileName": "/var/log/selfshop-telegram-bot/log-${shortdate}.log",
+                "fileName": "/var/log/selfshop-fleet-telegram-bot/log-${shortdate}.log",
                 "archiveAboveSize": 209715200,
                 "layout": "${longdate}|${logger}|${uppercase:${level}}|${message} ${exception:format=tostring}"
             },
             "dialogs": {
                 "type": "File",
-                "fileName": "/var/log/selfshop-telegram-bot/dialogs-${shortdate}.log",
+                "fileName": "/var/log/selfshop-fleet-telegram-bot/dialogs-${shortdate}.log",
                 "archiveAboveSize": 209715200,
                 "maxArchiveFiles": 90,
                 "layout": "${longdate}|${scopenested}|${message} ${exception:format=tostring}"
